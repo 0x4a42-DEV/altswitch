@@ -8,9 +8,9 @@ import NewsletterForm from "@/components/NewsletterForm";
 
 const siteUrl = siteOrigin();
 
-const title = "AltSwitch — SaaS & Open-Source Alternatives Directory";
+const title = "AltSwitch — Compare SaaS Alternatives Before You Switch";
 const description =
-  "Independent directory of SaaS and open-source software alternatives. Pricing notes and tradeoffs for Airtable, Pipedrive, Intercom, Zapier, and Mailchimp.";
+  "AltSwitch shows what you gain and give up before you switch: Pipedrive to Close, Intercom to Gorgias, Calendly to Cal.com, and Mailchimp to beehiiv.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -38,12 +38,6 @@ const switches: {
   note: string;
 }[] = [
   {
-    from: "Airtable",
-    to: "Teable",
-    href: "/alternatives/airtable",
-    note: "Spreadsheet-database on Postgres, with an open-source path.",
-  },
-  {
     from: "Pipedrive",
     to: "Close",
     href: "/alternatives/pipedrive",
@@ -56,10 +50,10 @@ const switches: {
     note: "Ecommerce helpdesk for Shopify and DTC brands.",
   },
   {
-    from: "Zapier",
-    to: "Make",
-    href: "/alternatives/zapier",
-    note: "Visual automation, often priced per operation.",
+    from: "Calendly",
+    to: "Cal.com",
+    href: "/alternatives/calendly",
+    note: "Open-source scheduling you can cloud-host or self-host.",
   },
   {
     from: "Mailchimp",
@@ -68,10 +62,16 @@ const switches: {
     note: "Simpler SMB email, or a newsletter platform.",
   },
   {
-    from: "Calendly",
-    to: "Cal.com",
-    href: "/alternatives/calendly",
-    note: "Open-source scheduling you can cloud-host or self-host.",
+    from: "Airtable",
+    to: "Teable",
+    href: "/alternatives/airtable",
+    note: "Spreadsheet-database on Postgres, with an open-source path.",
+  },
+  {
+    from: "Zapier",
+    to: "Make",
+    href: "/alternatives/zapier",
+    note: "Visual automation, often priced per operation.",
   },
   {
     from: "Typeform",
@@ -87,26 +87,46 @@ const switches: {
   },
 ];
 
+/**
+ * Done-affiliate parent pages, partner switches first.
+ * Calendly and Typeform are not `featured` in the catalog, so they are
+ * pulled in by slug — otherwise Cal.com and Tally never show here.
+ * Declined programs stay in the full directory only.
+ */
 const featuredLead = [
-  "airtable",
   "pipedrive",
   "intercom",
-  "zapier",
+  "calendly",
   "mailchimp",
+  "salesforce",
+  "airtable",
+  "zapier",
+  "typeform",
   "heroku",
   "zendesk",
-  "salesforce",
 ];
+
+const plainListingOnly = new Set([
+  "hubspot",
+  "help-scout",
+  "zoho",
+  "brevo",
+  "uneed",
+]);
 
 export default function HomePage() {
   const tools = getAllTools();
-  const featured = [...getFeaturedTools()].sort((a, b) => {
-    const ai = featuredLead.indexOf(a.slug);
-    const bi = featuredLead.indexOf(b.slug);
-    const ar = ai === -1 ? featuredLead.length : ai;
-    const br = bi === -1 ? featuredLead.length : bi;
-    return ar - br;
-  });
+  const bySlug = new Map(tools.map((tool) => [tool.slug, tool]));
+  const leadSet = new Set(featuredLead);
+  const featured = [
+    ...featuredLead.flatMap((slug) => {
+      const tool = bySlug.get(slug);
+      return tool ? [tool] : [];
+    }),
+    ...getFeaturedTools().filter(
+      (tool) => !leadSet.has(tool.slug) && !plainListingOnly.has(tool.slug),
+    ),
+  ];
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -137,14 +157,16 @@ export default function HomePage() {
       <section className="border-b border-zinc-200 bg-white">
         <div className="mx-auto max-w-5xl px-4 py-16 sm:py-20">
           <p className="text-sm font-medium uppercase tracking-wider text-indigo-600">
-            SaaS &amp; open-source alternatives directory
+            SaaS and open-source alternatives
           </p>
           <h1 className="mt-3 max-w-3xl text-4xl font-bold tracking-tight text-zinc-900 sm:text-5xl">
-            Compare alternatives to the software you already use.
+            Compare SaaS alternatives before you switch.
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-zinc-600">
-            AltSwitch is an independent directory — pricing notes, strengths,
-            and tradeoffs in plain language. Some links may earn us a commission.
+            We write pricing notes, strengths, and tradeoffs so you can see
+            what you gain and what you give up before you switch. Start with
+            Pipedrive to Close, Intercom to Gorgias, Calendly to Cal.com, or
+            Mailchimp to beehiiv. Some links may earn us a commission.
             Placement stays editorial.
           </p>
           <ul className="mt-6 flex flex-wrap gap-2 text-sm text-zinc-700">
@@ -169,8 +191,9 @@ export default function HomePage() {
       <section id="tools" className="mx-auto max-w-5xl scroll-mt-20 px-4 py-14">
         <h2 className="text-2xl font-semibold text-zinc-900">Popular switches</h2>
         <p className="mt-1 max-w-2xl text-zinc-600">
-          Start with a tool you know. Each link opens a full comparison with
-          several options and the tradeoffs written down.
+          We put Close, Gorgias, Cal.com, and beehiiv on the first cards. Each
+          link opens a full comparison with several options and the tradeoffs
+          written down.
         </p>
         <ul className="mt-8 grid gap-4 sm:grid-cols-2">
           {switches.map((row) => (
@@ -199,7 +222,9 @@ export default function HomePage() {
             Featured comparisons
           </h2>
           <p className="mt-1 text-zinc-600">
-            Wider set of tools teams look up on AltSwitch.
+            Pipedrive, Intercom, Calendly, and Mailchimp come first — those
+            pages link Close, Gorgias, Cal.com, and beehiiv. More comparisons
+            follow, and the full directory is below.
           </p>
         </div>
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
