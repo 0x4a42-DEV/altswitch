@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { getAllTools, getFeaturedTools } from "@/lib/data";
+import { getAllTools } from "@/lib/data";
 import { siteOrigin } from "@/lib/site";
 import SearchBox from "@/components/SearchBox";
 import ToolCard from "@/components/ToolCard";
@@ -87,46 +87,8 @@ const switches: {
   },
 ];
 
-/**
- * Done-affiliate parent pages, partner switches first.
- * Calendly and Typeform are not `featured` in the catalog, so they are
- * pulled in by slug — otherwise Cal.com and Tally never show here.
- * Declined programs stay in the full directory only.
- */
-const featuredLead = [
-  "pipedrive",
-  "intercom",
-  "calendly",
-  "mailchimp",
-  "salesforce",
-  "airtable",
-  "zapier",
-  "typeform",
-  "heroku",
-  "zendesk",
-];
-
-const plainListingOnly = new Set([
-  "hubspot",
-  "help-scout",
-  "zoho",
-  "brevo",
-  "uneed",
-]);
-
 export default function HomePage() {
   const tools = getAllTools();
-  const bySlug = new Map(tools.map((tool) => [tool.slug, tool]));
-  const leadSet = new Set(featuredLead);
-  const featured = [
-    ...featuredLead.flatMap((slug) => {
-      const tool = bySlug.get(slug);
-      return tool ? [tool] : [];
-    }),
-    ...getFeaturedTools().filter(
-      (tool) => !leadSet.has(tool.slug) && !plainListingOnly.has(tool.slug),
-    ),
-  ];
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -217,25 +179,7 @@ export default function HomePage() {
       </section>
 
       <section className="mx-auto max-w-5xl px-4 pb-14">
-        <div>
-          <h2 className="text-2xl font-semibold text-zinc-900">
-            Featured comparisons
-          </h2>
-          <p className="mt-1 text-zinc-600">
-            Pipedrive, Intercom, Calendly, and Mailchimp come first — those
-            pages link Close, Gorgias, Cal.com, and beehiiv. More comparisons
-            follow, and the full directory is below.
-          </p>
-        </div>
-        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {featured.map((tool) => (
-            <ToolCard key={tool.slug} tool={tool} />
-          ))}
-        </div>
-      </section>
-
-      <section className="mx-auto max-w-5xl px-4 pb-14">
-        <h2 className="text-2xl font-semibold text-zinc-900">Full directory</h2>
+        <h2 className="text-2xl font-semibold text-zinc-900">Directory</h2>
         <p className="mt-1 text-zinc-600">
           {tools.length} tools, each with alternatives, pricing notes, and
           tradeoffs.
