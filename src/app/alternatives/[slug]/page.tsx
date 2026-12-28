@@ -16,6 +16,7 @@ import AlternativeCard from "@/components/AlternativeCard";
 import OssHostingCta, { toolShowsOssHosting } from "@/components/OssHostingCta";
 import NewsletterForm from "@/components/NewsletterForm";
 import ToolCard from "@/components/ToolCard";
+import { getVsForIncumbent } from "@/lib/vs";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -66,6 +67,7 @@ export default async function ToolAlternativesPage({ params }: Props) {
 
   const related = relatedTools(tool, 6);
   const alsoCompare = toolsSharingAlternatives(tool, 4);
+  const headToHead = getVsForIncumbent(tool.slug);
   const faqs = buildFaqs(tool);
   const jsonLd = pageJsonLd(tool, faqs, siteUrl);
   const ossAlts = (tool.ossSection?.slugs ?? [])
@@ -150,6 +152,14 @@ export default async function ToolAlternativesPage({ params }: Props) {
                 Official site →
               </a>
             )}
+            {headToHead.length > 0 && (
+              <a
+                href="#head-to-head"
+                className="rounded-full bg-zinc-50 px-3 py-1 text-zinc-700 hover:bg-zinc-100"
+              >
+                Head-to-head
+              </a>
+            )}
             {tool.compareGuide && tool.compareGuide.rows.length > 0 && (
               <a
                 href="#which"
@@ -181,6 +191,33 @@ export default async function ToolAlternativesPage({ params }: Props) {
           </div>
         </div>
       </section>
+
+      {headToHead.length > 0 && (
+        <section
+          id="head-to-head"
+          className="mx-auto max-w-5xl scroll-mt-24 px-4 pt-12"
+        >
+          <h2 className="text-xl font-semibold text-zinc-900">
+            Head-to-head with {tool.name}
+          </h2>
+          <p className="mt-2 max-w-3xl text-sm text-zinc-600">
+            Focused comparisons against a partner tool. The full shortlist
+            stays on this page.
+          </p>
+          <ul className="mt-4 flex flex-wrap gap-3 text-sm">
+            {headToHead.map((row) => (
+              <li key={row.slug}>
+                <Link
+                  href={`/vs/${row.slug}`}
+                  className="rounded-full bg-indigo-50 px-3 py-1.5 text-indigo-700 hover:bg-indigo-100"
+                >
+                  {row.partner.name} vs {row.incumbent.name}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       {tool.compareGuide && tool.compareGuide.rows.length > 0 && (
         <section

@@ -5,6 +5,7 @@ import { siteOrigin } from "@/lib/site";
 import SearchBox from "@/components/SearchBox";
 import ToolCard from "@/components/ToolCard";
 import NewsletterForm from "@/components/NewsletterForm";
+import { getAllVsComparisons } from "@/lib/vs";
 
 const siteUrl = siteOrigin();
 
@@ -89,6 +90,7 @@ const switches: {
 
 export default function HomePage() {
   const tools = getAllTools();
+  const headToHead = getAllVsComparisons();
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -172,6 +174,38 @@ export default function HomePage() {
                 <p className="mt-4 text-sm font-medium text-indigo-600">
                   Compare alternatives →
                 </p>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="mx-auto max-w-5xl px-4 pb-14">
+        <div className="flex flex-wrap items-end justify-between gap-3">
+          <div>
+            <h2 className="text-2xl font-semibold text-zinc-900">
+              Head-to-head
+            </h2>
+            <p className="mt-1 max-w-2xl text-zinc-600">
+              Focused partner vs incumbent pages. Each one links back to the
+              full alternatives shortlist.
+            </p>
+          </div>
+          <Link
+            href="/vs"
+            className="text-sm font-medium text-indigo-600 hover:underline"
+          >
+            All comparisons →
+          </Link>
+        </div>
+        <ul className="mt-6 flex flex-wrap gap-2 text-sm">
+          {headToHead.map((row) => (
+            <li key={row.slug}>
+              <Link
+                href={`/vs/${row.slug}`}
+                className="inline-flex rounded-full bg-zinc-100 px-3 py-1.5 text-zinc-800 hover:bg-indigo-50 hover:text-indigo-700"
+              >
+                {row.partner.name} vs {row.incumbent.name}
               </Link>
             </li>
           ))}

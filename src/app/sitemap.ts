@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { getAllToolSlugs } from "@/lib/data";
+import { getAllVsSlugs } from "@/lib/vs";
 import { siteOrigin } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -11,6 +12,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "weekly" as const,
     priority: 0.8,
   }));
+  const vsEntries = getAllVsSlugs().map((slug) => ({
+    url: `${base}/vs/${slug}`,
+    lastModified: now,
+    changeFrequency: "weekly" as const,
+    priority: 0.85,
+  }));
 
   return [
     {
@@ -18,6 +25,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: now,
       changeFrequency: "daily",
       priority: 1,
+    },
+    {
+      url: `${base}/vs`,
+      lastModified: now,
+      changeFrequency: "weekly",
+      priority: 0.7,
     },
     {
       url: `${base}/about`,
@@ -38,5 +51,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.3,
     },
     ...toolEntries,
+    ...vsEntries,
   ];
 }

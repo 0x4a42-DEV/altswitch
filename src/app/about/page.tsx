@@ -88,6 +88,13 @@ export default function AboutPage() {
           can buy.
         </li>
         <li>
+          Focused{" "}
+          <Link href="/vs" className="text-indigo-600 hover:underline">
+            head-to-head comparisons
+          </Link>{" "}
+          when a partner tool sits next to a catalog incumbent.
+        </li>
+        <li>
           Optional email signup for occasional product updates. We store the
           address you submit and we don&apos;t sell it.{" "}
           <Link href="/privacy" className="text-indigo-600 hover:underline">
