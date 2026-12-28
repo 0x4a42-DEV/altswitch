@@ -50,12 +50,13 @@ export default function Footer() {
           </div>
         </div>
       </div>
-      <div className="border-t border-zinc-200 py-4 text-center text-xs text-zinc-400">
-        © {new Date().getFullYear()} AltSwitch. Some outbound links are{" "}
-        <Link href="/disclosure" className="hover:text-indigo-600">
-          affiliate partnerships
-        </Link>{" "}
-        and are labeled on the page.
+      <div className="border-t border-zinc-200 py-4 text-center text-xs text-zinc-500">
+        © {new Date().getFullYear()} AltSwitch. Some links may earn us a
+        commission. Placement stays editorial.{" "}
+        <Link href="/disclosure" className="text-indigo-600 hover:underline">
+          Affiliate disclosure
+        </Link>
+        .
       </div>
     </footer>
   );

@@ -7,23 +7,23 @@ import { siteOrigin } from "@/lib/site";
 export const metadata: Metadata = {
   metadataBase: new URL(siteOrigin()),
   title: {
-    default: "AltSwitch — SaaS & Open-Source Alternatives Directory",
+    default: "AltSwitch — Cheaper Software Alternatives",
     template: "%s | AltSwitch",
   },
   description:
-    "Independent directory of SaaS and open-source software alternatives, with pricing notes and tradeoffs.",
+    "Find cheaper or open-source alternatives to overpriced business software, with honest pricing notes and trade-offs.",
   openGraph: {
-    title: "AltSwitch — SaaS & Open-Source Alternatives Directory",
+    title: "AltSwitch — Cheaper Software Alternatives",
     description:
-      "Independent directory of SaaS and open-source software alternatives, with pricing notes and tradeoffs.",
+      "Find cheaper or open-source alternatives to overpriced business software, with honest pricing notes and trade-offs.",
     type: "website",
     siteName: "AltSwitch",
   },
   twitter: {
     card: "summary_large_image",
-    title: "AltSwitch — SaaS & Open-Source Alternatives Directory",
+    title: "AltSwitch — Cheaper Software Alternatives",
     description:
-      "Independent directory of SaaS and open-source software alternatives.",
+      "Find cheaper or open-source alternatives to overpriced business software, with honest pricing notes and trade-offs.",
   },
 };
 

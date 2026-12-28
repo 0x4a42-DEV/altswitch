@@ -9,9 +9,9 @@ import { getAllVsComparisons } from "@/lib/vs";
 
 const siteUrl = siteOrigin();
 
-const title = "AltSwitch — Compare SaaS Alternatives Before You Switch";
+const title = "AltSwitch — Find Cheaper Software Alternatives";
 const description =
-  "AltSwitch shows what you gain and give up before you switch: Pipedrive to Close, Intercom to Gorgias, Calendly to Cal.com, and Mailchimp to beehiiv.";
+  "Find cheaper or open-source alternatives to overpriced business software, with honest pricing notes and trade-offs.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -30,6 +30,14 @@ export const metadata: Metadata = {
     description,
   },
 };
+
+/** Starter links under search. Internal pages only — no affiliate URLs here. */
+const starterLinks: { href: string; label: string }[] = [
+  { href: "/alternatives/freshdesk", label: "Freshdesk alternatives" },
+  { href: "/alternatives/mailchimp", label: "Mailchimp alternatives" },
+  { href: "/alternatives/pipedrive", label: "Pipedrive alternatives" },
+  { href: "/alternatives/typeform", label: "Typeform alternatives" },
+];
 
 /** Wired clusters only. Internal pages — no affiliate URLs here. */
 const switches: {
@@ -119,46 +127,44 @@ export default function HomePage() {
       />
 
       <section className="border-b border-zinc-200 bg-white">
-        <div className="mx-auto max-w-5xl px-4 py-16 sm:py-20">
+        <div className="mx-auto max-w-5xl px-4 py-8 sm:py-16">
           <p className="text-sm font-medium uppercase tracking-wider text-indigo-600">
-            SaaS and open-source alternatives
+            Cheaper and open-source alternatives
           </p>
-          <h1 className="mt-3 max-w-3xl text-4xl font-bold tracking-tight text-zinc-900 sm:text-5xl">
-            Compare SaaS alternatives before you switch.
+          <h1 className="mt-2 max-w-3xl text-3xl font-bold tracking-tight text-zinc-900 sm:mt-3 sm:text-5xl">
+            Compare alternatives before you switch.
           </h1>
-          <p className="mt-4 max-w-2xl text-lg text-zinc-600">
-            We write pricing notes, strengths, and tradeoffs so you can see
-            what you gain and what you give up before you switch. Start with
-            Pipedrive to Close, Intercom to Gorgias, Calendly to Cal.com, or
-            Mailchimp to beehiiv. Some links may earn us a commission.
-            Placement stays editorial.
+          <p className="mt-3 max-w-2xl text-base text-zinc-600 sm:mt-4 sm:text-lg">
+            We help you find cheaper or open-source alternatives to overpriced
+            business software, with honest pricing notes and trade-offs.
           </p>
-          <ul className="mt-6 flex flex-wrap gap-2 text-sm text-zinc-700">
-            <li className="rounded-full bg-zinc-100 px-3 py-1">
-              {tools.length} tools in the directory
-            </li>
-            <li className="rounded-full bg-zinc-100 px-3 py-1">
-              Open-source options called out
-            </li>
-            <li className="rounded-full bg-zinc-100 px-3 py-1">
-              <a href="mailto:hello@altswitch.xyz" className="hover:text-indigo-600">
-                hello@altswitch.xyz
-              </a>
-            </li>
-          </ul>
-          <div className="mt-8">
+          <div className="mt-5 sm:mt-8">
             <SearchBox tools={tools} />
           </div>
-          <p className="mt-4 text-sm text-zinc-600">
-            Estimate a seat or usage bill with the{" "}
-            <Link href="/calculator" className="text-indigo-600 hover:underline">
-              SaaS seat-tax calculator
+          <ul className="mt-4 flex flex-wrap gap-2">
+            {starterLinks.map((item) => (
+              <li key={item.href}>
+                <Link
+                  href={item.href}
+                  className="inline-flex min-h-11 items-center rounded-full border border-zinc-300 bg-white px-3.5 py-2 text-sm font-medium text-zinc-800 hover:border-indigo-300 hover:text-indigo-700"
+                >
+                  {item.label}
+                </Link>
+              </li>
+            ))}
+            <li>
+              <Link
+                href="/calculator"
+                className="inline-flex min-h-11 items-center rounded-full bg-indigo-600 px-3.5 py-2 text-sm font-medium text-white hover:bg-indigo-500"
+              >
+                Savings calculator
+              </Link>
+            </li>
+          </ul>
+          <p className="mt-3 text-sm text-zinc-600">
+            <Link href="/vs" className="font-medium text-indigo-600 hover:underline">
+              Compare head-to-head
             </Link>
-            , or open a{" "}
-            <Link href="/vs" className="text-indigo-600 hover:underline">
-              head-to-head comparison
-            </Link>
-            .
           </p>
         </div>
       </section>
@@ -195,11 +201,11 @@ export default function HomePage() {
         <div className="rounded-2xl border border-indigo-200 bg-indigo-50/50 p-5 sm:flex sm:items-center sm:justify-between sm:gap-6">
           <div>
             <h2 className="text-xl font-semibold text-zinc-900">
-              SaaS seat-tax calculator
+              Savings calculator
             </h2>
             <p className="mt-1 max-w-2xl text-sm text-zinc-600">
               Plug in seats, contacts, tickets, or tasks. See an annual list-price
-              estimate against wired alternatives, then share the URL.
+              estimate against alternatives we cover, then share the URL.
             </p>
           </div>
           <Link

@@ -533,6 +533,14 @@ export default async function ToolAlternativesPage({ params }: Props) {
         <h2 className="text-xl font-semibold text-zinc-900">
           {tool.alternatives.length} alternatives
         </h2>
+        {hasCommissionLink && (
+          <p className="mt-2 text-sm text-zinc-500">
+            Some links may earn us a commission.{" "}
+            <Link href="/disclosure" className="text-indigo-600 hover:underline">
+              Disclosure
+            </Link>
+          </p>
+        )}
         <div className="mt-6 grid gap-4 sm:grid-cols-2">
           {tool.alternatives.map((alt) => (
             <AlternativeCard key={alt.slug} alt={alt} />
