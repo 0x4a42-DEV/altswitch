@@ -22,6 +22,9 @@ export default function Footer() {
         </div>
         <div className="flex flex-col gap-2 sm:items-end">
           <div className="flex flex-wrap gap-x-6 gap-y-2 sm:justify-end">
+            <Link href="/vs" className="hover:text-indigo-600">
+              Head-to-head
+            </Link>
             <Link href="/about" className="hover:text-indigo-600">
               About
             </Link>

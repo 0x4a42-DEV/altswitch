@@ -57,3 +57,50 @@ export interface Subscriber {
   toolSlug?: string;
   createdAt: string;
 }
+
+/** One side of a head-to-head `/vs/[slug]` page. Facts come from catalog notes. */
+export interface VsSide {
+  /** Affiliate / catalog slug passed to `affiliateUrl()`. */
+  slug: string;
+  name: string;
+  website: string;
+  pricing: PricingVibe;
+  oneLiner: string;
+  bestFor: string;
+  pricingNotes: string;
+  pros: string[];
+  cons: string[];
+}
+
+export interface VsTableRow {
+  label: string;
+  partner: string;
+  incumbent: string;
+}
+
+export interface VsStep {
+  title: string;
+  body: string;
+}
+
+/** Dedicated partner-vs-incumbent comparison. One side is always a wired partner. */
+export interface VsComparison {
+  slug: string;
+  category: string;
+  /** `/alternatives/[slug]` page for the incumbent. */
+  incumbentToolSlug: string;
+  partner: VsSide;
+  incumbent: VsSide;
+  seoTitle: string;
+  seoDescription: string;
+  h1: string;
+  intro: string;
+  verdict: string;
+  table: VsTableRow[];
+  differences: VsStep[];
+  choosePartner: string[];
+  chooseIncumbent: string[];
+  switching: VsStep[];
+  faqs: { question: string; answer: string }[];
+  relatedSlugs: string[];
+}
