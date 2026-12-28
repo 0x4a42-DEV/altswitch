@@ -9,6 +9,7 @@ import {
   relatedVsComparisons,
   vsPageJsonLd,
 } from "@/lib/vs";
+import { getToolBySlug } from "@/lib/data";
 import NewsletterForm from "@/components/NewsletterForm";
 import OssHostingCta from "@/components/OssHostingCta";
 
@@ -70,9 +71,21 @@ export default async function VsComparisonPage({ params }: Props) {
     slug: partner.slug,
     name: partner.name,
   });
+  const incumbentHref = affiliateUrl(incumbent.website, undefined, {
+    slug: incumbent.slug,
+    name: incumbent.name,
+  });
+  const incumbentSponsored = isSponsoredOutbound(incumbent.website, undefined, {
+    slug: incumbent.slug,
+    name: incumbent.name,
+  });
   const related = relatedVsComparisons(comparison);
   const jsonLd = vsPageJsonLd(comparison, siteUrl);
-  const showHosting = partner.pricing === "oss";
+  const showHosting = partner.pricing === "oss" || incumbent.pricing === "oss";
+  const alternativesTool = getToolBySlug(comparison.incumbentToolSlug);
+  const alternativesLabel = alternativesTool?.name ?? incumbent.name;
+  const showCommission = partnerSponsored || incumbentSponsored;
+  const showIncumbentVisit = !comparison.hideIncumbentVisit;
 
   return (
     <div>
@@ -102,7 +115,7 @@ export default async function VsComparisonPage({ params }: Props) {
           <p className="mt-3 max-w-2xl text-lg text-zinc-600">
             {comparison.intro}
           </p>
-          {partnerSponsored && (
+          {showCommission && (
             <p className="mt-4 text-sm text-zinc-500">
               Some links may earn us a commission.{" "}
               <Link href="/disclosure" className="text-indigo-600 hover:underline">
@@ -164,19 +177,21 @@ export default async function VsComparisonPage({ params }: Props) {
             >
               Visit {partner.name} →
             </a>
-            <a
-              href={incumbent.website}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center rounded-full border border-zinc-300 bg-white px-4 py-2 text-sm font-medium text-zinc-800 hover:border-indigo-300 hover:text-indigo-700"
-            >
-              Visit {incumbent.name} →
-            </a>
+            {showIncumbentVisit && (
+              <a
+                href={incumbentHref}
+                target="_blank"
+                rel={outboundRel(incumbentSponsored)}
+                className="inline-flex items-center rounded-full border border-zinc-300 bg-white px-4 py-2 text-sm font-medium text-zinc-800 hover:border-indigo-300 hover:text-indigo-700"
+              >
+                Visit {incumbent.name} →
+              </a>
+            )}
             <Link
               href={`/alternatives/${comparison.incumbentToolSlug}`}
               className="inline-flex items-center rounded-full bg-zinc-100 px-4 py-2 text-sm font-medium text-zinc-800 hover:bg-indigo-50 hover:text-indigo-700"
             >
-              All {incumbent.name} alternatives →
+              All {alternativesLabel} alternatives →
             </Link>
           </div>
         </div>
@@ -336,14 +351,16 @@ export default async function VsComparisonPage({ params }: Props) {
                 <li key={item}>{item}</li>
               ))}
             </ul>
-            <a
-              href={incumbent.website}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-4 inline-flex text-sm font-medium text-indigo-600 hover:text-indigo-500"
-            >
-              Visit {incumbent.name} →
-            </a>
+            {showIncumbentVisit && (
+              <a
+                href={incumbentHref}
+                target="_blank"
+                rel={outboundRel(incumbentSponsored)}
+                className="mt-4 inline-flex text-sm font-medium text-indigo-600 hover:text-indigo-500"
+              >
+                Visit {incumbent.name} →
+              </a>
+            )}
           </article>
         </div>
       </section>
@@ -403,11 +420,15 @@ export default async function VsComparisonPage({ params }: Props) {
             href={`/alternatives/${comparison.incumbentToolSlug}`}
             className="text-indigo-600 hover:underline"
           >
-            {incumbent.name} alternatives
+            {alternativesLabel} alternatives
           </Link>
           {" · "}
           <Link href="/vs" className="text-indigo-600 hover:underline">
             All head-to-head comparisons
+          </Link>
+          {" · "}
+          <Link href="/calculator" className="text-indigo-600 hover:underline">
+            Seat-tax calculator
           </Link>
         </p>
       </section>

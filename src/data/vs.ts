@@ -1,10 +1,11 @@
 import type { VsComparison } from "@/lib/types";
+import { vsComparisonsBatch2 } from "./vs-batch2";
 
 /**
  * Head-to-head pages. One side is always a wired partner from affiliates.ts.
  * Pricing and tradeoffs are catalog notes — not a live price crawl.
  */
-export const vsComparisons: VsComparison[] = [
+const vsComparisonsBatch1: VsComparison[] = [
   {
     slug: "gorgias-vs-freshdesk",
     category: "Support",
@@ -468,7 +469,7 @@ export const vsComparisons: VsComparison[] = [
           "The Pipedrive alternatives page lists Close, Attio, Twenty, and EspoCRM, with pricing notes and tradeoffs.",
       },
     ],
-    relatedSlugs: ["close-vs-salesforce"],
+    relatedSlugs: ["close-vs-salesforce", "close-vs-hubspot"],
   },
   {
     slug: "close-vs-salesforce",
@@ -627,7 +628,7 @@ export const vsComparisons: VsComparison[] = [
           "The Salesforce alternatives page lists Close, Pipedrive, Twenty, EspoCRM, and Attio, with pricing notes and tradeoffs.",
       },
     ],
-    relatedSlugs: ["close-vs-pipedrive"],
+    relatedSlugs: ["close-vs-pipedrive", "close-vs-hubspot"],
   },
   {
     slug: "mailerlite-vs-mailchimp",
@@ -780,7 +781,7 @@ export const vsComparisons: VsComparison[] = [
           "The Mailchimp alternatives page lists MailerLite, beehiiv, Kit, Buttondown, Listmonk, and others, with pricing notes and tradeoffs.",
       },
     ],
-    relatedSlugs: ["beehiiv-vs-mailchimp"],
+    relatedSlugs: ["beehiiv-vs-mailchimp", "beehiiv-vs-mailerlite"],
   },
   {
     slug: "beehiiv-vs-mailchimp",
@@ -936,7 +937,7 @@ export const vsComparisons: VsComparison[] = [
           "The Mailchimp alternatives page lists MailerLite, beehiiv, Kit, Buttondown, Listmonk, and others, with pricing notes and tradeoffs.",
       },
     ],
-    relatedSlugs: ["mailerlite-vs-mailchimp"],
+    relatedSlugs: ["mailerlite-vs-mailchimp", "beehiiv-vs-mailerlite"],
   },
   {
     slug: "tally-vs-typeform",
@@ -1087,7 +1088,7 @@ export const vsComparisons: VsComparison[] = [
           "The Typeform alternatives page lists Tally, Fillout, Google Forms, Typebot, and Formbricks, with pricing notes and tradeoffs.",
       },
     ],
-    relatedSlugs: [],
+    relatedSlugs: ["tally-vs-jotform"],
   },
   {
     slug: "teable-vs-airtable",
@@ -1244,7 +1245,7 @@ export const vsComparisons: VsComparison[] = [
           "The Airtable alternatives page lists Teable, NocoDB, Baserow, Grist, Notion Databases, and Rows, with pricing notes and tradeoffs.",
       },
     ],
-    relatedSlugs: ["teable-vs-coda"],
+    relatedSlugs: ["teable-vs-coda", "teable-vs-nocodb"],
   },
   {
     slug: "teable-vs-coda",
@@ -1549,7 +1550,7 @@ export const vsComparisons: VsComparison[] = [
           "The Zapier alternatives page lists Make, Activepieces, Pipedream, and Windmill, with pricing notes and tradeoffs.",
       },
     ],
-    relatedSlugs: [],
+    relatedSlugs: ["make-vs-n8n"],
   },
   {
     slug: "cal-com-vs-calendly",
@@ -1703,7 +1704,7 @@ export const vsComparisons: VsComparison[] = [
           "The Calendly alternatives page lists Cal.com, SavvyCal, Motion, and Microsoft Bookings, with pricing notes and tradeoffs.",
       },
     ],
-    relatedSlugs: [],
+    relatedSlugs: ["cal-com-vs-doodle"],
   },
   {
     slug: "railway-vs-heroku",
@@ -1855,6 +1856,11 @@ export const vsComparisons: VsComparison[] = [
           "The Heroku alternatives page lists Railway, Render, Fly.io, DigitalOcean App Platform, Coolify, and Vultr, with pricing notes and tradeoffs.",
       },
     ],
-    relatedSlugs: [],
+    relatedSlugs: ["railway-vs-digitalocean", "digitalocean-vs-vultr"],
   },
+];
+
+export const vsComparisons: VsComparison[] = [
+  ...vsComparisonsBatch1,
+  ...vsComparisonsBatch2,
 ];

@@ -120,4 +120,14 @@ export interface VsComparison {
   switching: VsStep[];
   faqs: { question: string; answer: string }[];
   relatedSlugs: string[];
+  /**
+   * Extra `/alternatives/[slug]` pages that should also list this comparison.
+   * Used when the second product is not itself a catalog incumbent.
+   */
+  alsoOnToolSlugs?: string[];
+  /**
+   * Hide the incumbent Visit button. Used for declined programs where the
+   * site does not send traffic (HubSpot).
+   */
+  hideIncumbentVisit?: boolean;
 }

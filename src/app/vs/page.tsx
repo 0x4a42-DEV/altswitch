@@ -7,7 +7,7 @@ const siteUrl = siteOrigin();
 
 const title = "Head-to-head comparisons (2026)";
 const description =
-  "Focused X vs Y pages: Gorgias vs Freshdesk, Close vs Pipedrive, MailerLite vs Mailchimp, Tally vs Typeform, and other partner matchups against catalog incumbents.";
+  "Focused X vs Y pages: Gorgias vs Freshdesk, Close vs Pipedrive, beehiiv vs MailerLite, Make vs n8n, and other partner matchups against catalog incumbents.";
 
 export const metadata: Metadata = {
   title,
@@ -58,6 +58,13 @@ export default function VsHubPage() {
             <Link href="/disclosure" className="text-indigo-600 hover:underline">
               Disclosure
             </Link>
+          </p>
+          <p className="mt-4 text-sm text-zinc-600">
+            Need a bill estimate first?{" "}
+            <Link href="/calculator" className="text-indigo-600 hover:underline">
+              Open the SaaS seat-tax calculator
+            </Link>
+            .
           </p>
         </div>
       </section>
