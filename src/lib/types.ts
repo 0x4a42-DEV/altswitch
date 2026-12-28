@@ -31,8 +31,25 @@ export interface Tool {
   h1?: string;
   /** Extra intro paragraph under the description */
   intro?: string;
+  /** Decision-oriented verdict under the intro. Rendered only when present. */
+  verdict?: string;
   /** Scannable "job → pick" rows under the intro */
-  quickPicks?: { useCase: string; pick: string }[];
+  quickPicks?: { useCase: string; pick: string; slugs?: string[] }[];
+  /**
+   * Pricing-model and switching comparison. Facts only — no invented prices.
+   * Rendered only when present.
+   */
+  pricingCompare?: {
+    heading: string;
+    intro: string;
+    rows: {
+      name: string;
+      slug?: string;
+      billing: string;
+      migration: string;
+      dealbreaker: string;
+    }[];
+  };
   /** Optional highlighted section, e.g. "Open-source X alternatives" */
   ossSection?: { heading: string; intro: string; slugs: string[] };
   /** Scannable when / poor-fit notes. Rendered only when present. */

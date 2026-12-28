@@ -10,7 +10,7 @@ import {
   tradeoffLine,
   internalToolSlugForAlt,
 } from "@/lib/seo";
-import { isSponsoredOutbound } from "@/lib/affiliate";
+import { affiliateUrl, isSponsoredOutbound } from "@/lib/affiliate";
 import { siteOrigin } from "@/lib/site";
 import AlternativeCard from "@/components/AlternativeCard";
 import OssHostingCta, { toolShowsOssHosting } from "@/components/OssHostingCta";
@@ -111,23 +111,11 @@ export default async function ToolAlternativesPage({ params }: Props) {
               {tool.intro}
             </p>
           )}
-          {tool.quickPicks && tool.quickPicks.length > 0 && (
-            <div className="mt-5 max-w-2xl">
-              <p className="text-sm font-medium text-zinc-800">Quick picks</p>
-              <ul className="mt-2 divide-y divide-zinc-100 rounded-xl border border-zinc-200 bg-white">
-                {tool.quickPicks.map((row) => (
-                  <li
-                    key={row.useCase}
-                    className="flex flex-col gap-0.5 px-3 py-2.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"
-                  >
-                    <span className="text-sm text-zinc-500">{row.useCase}</span>
-                    <span className="text-sm font-medium text-zinc-900">
-                      {row.pick}
-                    </span>
-                  </li>
-                ))}
-              </ul>
-            </div>
+          {tool.verdict && (
+            <p className="mt-4 max-w-2xl text-base leading-relaxed text-zinc-800">
+              <span className="font-medium text-zinc-900">Quick verdict. </span>
+              {tool.verdict}
+            </p>
           )}
           {hasCommissionLink && (
             <p className="mt-4 text-sm text-zinc-500">
@@ -136,6 +124,71 @@ export default async function ToolAlternativesPage({ params }: Props) {
                 Disclosure
               </Link>
             </p>
+          )}
+          {tool.quickPicks && tool.quickPicks.length > 0 && (
+            <div className="mt-5 max-w-2xl">
+              <p className="text-sm font-medium text-zinc-800">Quick picks</p>
+              <ul className="mt-2 divide-y divide-zinc-100 rounded-xl border border-zinc-200 bg-white">
+                {tool.quickPicks.map((row) => {
+                  const rowAlts = (row.slugs ?? [])
+                    .map((slug) =>
+                      tool.alternatives.find((alt) => alt.slug === slug),
+                    )
+                    .filter((alt): alt is NonNullable<typeof alt> =>
+                      Boolean(alt),
+                    );
+                  return (
+                    <li
+                      key={row.useCase}
+                      className="flex flex-col gap-1 px-3 py-2.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"
+                    >
+                      <span className="text-sm text-zinc-500">{row.useCase}</span>
+                      <span className="flex flex-wrap items-baseline gap-x-2 gap-y-1 text-sm font-medium text-zinc-900">
+                        {rowAlts.length > 0
+                          ? rowAlts.map((alt, i) => (
+                              <span key={alt.slug}>
+                                {i > 0 && (
+                                  <span className="font-normal text-zinc-400">
+                                    {" "}
+                                    or{" "}
+                                  </span>
+                                )}
+                                <a
+                                  href={`#alt-${alt.slug}`}
+                                  className="hover:text-indigo-600"
+                                >
+                                  {alt.name}
+                                </a>
+                              </span>
+                            ))
+                          : row.pick}
+                        {rowAlts
+                          .filter((alt) =>
+                            isSponsoredOutbound(alt.website, alt.affiliateParam, {
+                              slug: alt.slug,
+                              name: alt.name,
+                            }),
+                          )
+                          .map((alt) => (
+                            <a
+                              key={`visit-${alt.slug}`}
+                              href={affiliateUrl(alt.website, alt.affiliateParam, {
+                                slug: alt.slug,
+                                name: alt.name,
+                              })}
+                              target="_blank"
+                              rel="sponsored noopener noreferrer"
+                              className="font-normal text-indigo-600 hover:underline"
+                            >
+                              Visit {alt.name} →
+                            </a>
+                          ))}
+                      </span>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
           )}
           {showHosting && <OssHostingCta />}
           <div className="mt-4 flex flex-wrap gap-3 text-sm">
@@ -166,6 +219,14 @@ export default async function ToolAlternativesPage({ params }: Props) {
                 className="rounded-full bg-zinc-50 px-3 py-1 text-zinc-700 hover:bg-zinc-100"
               >
                 Which fits
+              </a>
+            )}
+            {tool.pricingCompare && tool.pricingCompare.rows.length > 0 && (
+              <a
+                href="#pricing"
+                className="rounded-full bg-zinc-50 px-3 py-1 text-zinc-700 hover:bg-zinc-100"
+              >
+                Pricing
               </a>
             )}
             <a
@@ -301,6 +362,68 @@ export default async function ToolAlternativesPage({ params }: Props) {
                 );
               })}
             </div>
+          </div>
+        </section>
+      )}
+
+      {tool.pricingCompare && tool.pricingCompare.rows.length > 0 && (
+        <section
+          id="pricing"
+          className="mx-auto max-w-5xl scroll-mt-24 px-4 py-12"
+        >
+          <h2 className="text-xl font-semibold text-zinc-900">
+            {tool.pricingCompare.heading}
+          </h2>
+          <p className="mt-2 max-w-3xl text-sm leading-relaxed text-zinc-600">
+            {tool.pricingCompare.intro}
+          </p>
+          <div className="mt-6 overflow-x-auto rounded-2xl border border-zinc-200 bg-white">
+            <table className="min-w-full text-left text-sm">
+              <thead className="border-b border-zinc-200 bg-zinc-50 text-xs font-semibold uppercase tracking-wide text-zinc-500">
+                <tr>
+                  <th className="px-4 py-3">Tool</th>
+                  <th className="px-4 py-3">Billing model</th>
+                  <th className="px-4 py-3">Setup / migration</th>
+                  <th className="px-4 py-3">Dealbreaker</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-zinc-100">
+                {tool.pricingCompare.rows.map((row, i) => {
+                  const alt = row.slug
+                    ? tool.alternatives.find((item) => item.slug === row.slug)
+                    : undefined;
+                  return (
+                    <tr
+                      key={row.name}
+                      className={i === 0 ? "bg-indigo-50/40" : "hover:bg-zinc-50"}
+                    >
+                      <td className="px-4 py-3 font-medium text-zinc-900">
+                        {alt ? (
+                          <a
+                            href={`#alt-${alt.slug}`}
+                            className="hover:text-indigo-600"
+                          >
+                            {row.name}
+                          </a>
+                        ) : (
+                          row.name
+                        )}
+                        {i === 0 && (
+                          <span className="ml-2 text-xs font-normal text-zinc-500">
+                            (current)
+                          </span>
+                        )}
+                      </td>
+                      <td className="px-4 py-3 text-zinc-600">{row.billing}</td>
+                      <td className="px-4 py-3 text-zinc-600">{row.migration}</td>
+                      <td className="px-4 py-3 text-zinc-600">
+                        {row.dealbreaker}
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
           </div>
         </section>
       )}
