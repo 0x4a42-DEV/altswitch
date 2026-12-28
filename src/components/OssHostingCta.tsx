@@ -54,7 +54,7 @@ function HostLink({
     <a
       href={host.href}
       target="_blank"
-      rel="noopener noreferrer sponsored"
+      rel="sponsored noopener noreferrer"
       className={`inline-flex items-center rounded-full font-medium ${size} ${tone}`}
     >
       {host.label}

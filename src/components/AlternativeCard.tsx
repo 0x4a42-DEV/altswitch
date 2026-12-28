@@ -89,7 +89,7 @@ export default function AlternativeCard({ alt }: { alt: Alternative }) {
         <a
           href={href}
           target="_blank"
-          rel={isSponsored ? "noopener noreferrer sponsored" : "noopener noreferrer"}
+          rel={isSponsored ? "sponsored noopener noreferrer" : "noopener noreferrer"}
           className="text-indigo-600 hover:text-indigo-500"
         >
           Visit website →

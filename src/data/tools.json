@@ -1,5 +1,5 @@
 [
-  {
+{
     "slug": "notion",
     "name": "Notion",
     "category": "Productivity",
@@ -124,7 +124,7 @@
       }
     ]
   },
-  {
+{
     "slug": "slack",
     "name": "Slack",
     "category": "Communication",
@@ -249,7 +249,7 @@
       }
     ]
   },
-  {
+{
     "slug": "jira",
     "name": "Jira",
     "category": "Project Management",
@@ -360,30 +360,47 @@
     "name": "Salesforce",
     "category": "CRM",
     "tagline": "Enterprise customer relationship management",
-    "description": "Salesforce is powerful but expensive and complex. SMBs often migrate to simpler CRMs or open-source options.",
+    "description": "Salesforce is a powerful enterprise CRM billed per user. SMBs often leave when seat cost and admin complexity outrun an outbound sales desk.",
     "website": "https://www.salesforce.com",
     "featured": true,
-    "seoTitle": "Salesforce Alternatives (2026): Close, Pipedrive & Twenty",
-    "seoDescription": "Looking for Salesforce alternatives? Compare Close, Pipedrive, Attio, Twenty & EspoCRM \u2014 outbound calling, pipelines, open-source self-host. Fair notes.",
+    "seoTitle": "Salesforce Alternatives (2026): Per-User Cost, Close & Switching Guide",
+    "seoDescription": "Leaving Salesforce? Compare per-user enterprise CRM billing with Close for outbound calling, Pipedrive for pipelines, and Twenty or EspoCRM to self-host — plus a migration checklist.",
     "h1": "Salesforce alternatives (2026)",
-    "intro": "Looking for Salesforce alternatives? Close for outbound calling and SMS, Pipedrive for pipeline-first sales, Attio for a flexible modern model, or Twenty / EspoCRM to self-host open source. Pick by job below, then use the comparison table for pricing and tradeoffs.",
+    "intro": "Teams leave Salesforce when per-user cost and admin surface are more than the sales motion needs, when reps want calling inside the CRM, or when they want software they can host. Close is the outbound desk on this page. Pipedrive is the pipeline-first CRM. Twenty and EspoCRM are the open-source options. Attio fits a flexible modern model.",
     "quickPicks": [
       {
         "useCase": "Outbound calling / SMS",
-        "pick": "Close"
+        "pick": "Close",
+        "slugs": [
+          "close"
+        ]
       },
       {
         "useCase": "Pipeline-first sales CRM",
-        "pick": "Pipedrive"
+        "pick": "Pipedrive",
+        "slugs": [
+          "pipedrive"
+        ]
+      },
+      {
+        "useCase": "Flexible modern data model",
+        "pick": "Attio",
+        "slugs": [
+          "attio"
+        ]
       },
       {
         "useCase": "Open source / self-host",
-        "pick": "Twenty or EspoCRM"
+        "pick": "Twenty or EspoCRM",
+        "slugs": [
+          "twenty",
+          "espocrm"
+        ]
       }
     ],
     "ossSection": {
       "heading": "Open-source Salesforce alternatives",
-      "intro": "Want a CRM you can self-host instead of Salesforce seats? Twenty aims at a modern Salesforce-inspired experience; EspoCRM is a mature open-source CRM with extensible entities. Neither is a Salesforce clone \u2014 match your sales motion and admin capacity before migrating orgs.",
+      "intro": "Want a CRM you can self-host instead of Salesforce seats? Twenty aims at a modern Salesforce-inspired experience; EspoCRM is a mature open-source CRM with extensible entities. Neither is a Salesforce clone — match your sales motion and admin capacity before migrating orgs.",
       "slugs": [
         "twenty",
         "espocrm"
@@ -393,13 +410,13 @@
       {
         "slug": "close",
         "name": "Close",
-        "oneLiner": "Sales CRM with built-in calling \u2014 simpler than Salesforce for outbound teams.",
+        "oneLiner": "Sales CRM with built-in calling — simpler than Salesforce for outbound teams.",
         "pricing": "paid",
         "website": "https://www.close.com",
         "pros": [
           "Calling/email built-in",
           "Fast for SDR workflows",
-          "Less \u201cmarketing suite\u201d bloat",
+          "Less “marketing suite” bloat",
           "Built-in calling, SMS and email on all plans, plus Chloe AI sales agent"
         ],
         "cons": [
@@ -446,7 +463,7 @@
           "Enterprise features catching up"
         ],
         "bestFor": "Startups wanting a modern CRM they can fork/self-host.",
-        "pricingNotes": "Open source; cloud offerings emerging \u2014 check current plans."
+        "pricingNotes": "Open source; cloud offerings emerging — check current plans."
       },
       {
         "slug": "espocrm",
@@ -484,7 +501,7 @@
           "Pricing for scale TBD"
         ],
         "bestFor": "Startups that want a modern, relational CRM.",
-        "pricingNotes": "Freemium/paid \u2014 verify seat and enrichment pricing."
+        "pricingNotes": "Freemium/paid — verify seat and enrichment pricing."
       },
       {
         "slug": "hubspot-crm",
@@ -502,7 +519,7 @@
           "Can push upsells",
           "Complex when fully loaded"
         ],
-        "bestFor": "Comparison listing only \u2014 not a recommended switch. Outbound on this page points to Close.",
+        "bestFor": "Comparison listing only — not a recommended switch. Outbound on this page points to Close.",
         "pricingNotes": "Free CRM forever; Marketing/Sales hubs are paid seats."
       },
       {
@@ -521,12 +538,150 @@
           "Ecosystem locked to Zoho",
           "Support mixed reviews"
         ],
-        "bestFor": "Comparison listing only \u2014 not a recommended switch. Outbound on this page points to Close.",
-        "pricingNotes": "Free forever for up to 3 users (limits apply). Paid Standard/Professional/Enterprise billed per user/month \u2014 verify current prices on Zoho."
+        "bestFor": "Comparison listing only — not a recommended switch. Outbound on this page points to Close.",
+        "pricingNotes": "Free forever for up to 3 users (limits apply). Paid Standard/Professional/Enterprise billed per user/month — verify current prices on Zoho."
+      }
+    ],
+    "verdict": "Stay on Salesforce when the org depends on custom objects, the ecosystem, and enterprise admin. Move to Close when an SMB or outbound team wants calling and SMS without that complexity. Pipedrive fits a visual pipeline. Twenty or EspoCRM fit when you want to self-host.",
+    "compareGuide": {
+      "heading": "Which Salesforce alternative fits",
+      "intro": "Same shortlist, different jobs. Our Salesforce notes do not quote a seat price. Confirm the edition you actually run on Salesforce’s pricing page.",
+      "rows": [
+        {
+          "title": "Close",
+          "slugs": [
+            "close"
+          ],
+          "when": "An outbound team wants calling, SMS, and email in the CRM without Salesforce admin. Catalog notes: from $9/user/mo (Solo, annual) to $139 (Scale). No free plan. Workflows and the power dialer start on Growth at $99/user/mo annual.",
+          "skip": "You need Salesforce custom objects, a large AppExchange footprint, or a pipeline-only board. Close is not a Salesforce clone."
+        },
+        {
+          "title": "Pipedrive",
+          "slugs": [
+            "pipedrive"
+          ],
+          "when": "Reps live in deal stages and want a pipeline-first CRM with a lighter setup than Salesforce. Pipedrive is paid per seat. Our notes do not quote Pipedrive’s current seat prices.",
+          "skip": "You need Salesforce’s enterprise objects and ecosystem, or built-in calling as the core of the product."
+        },
+        {
+          "title": "Attio",
+          "slugs": [
+            "attio"
+          ],
+          "when": "A startup wants a flexible, data-driven CRM with a modern UX. Attio is freemium. This page does not list Attio’s dollar prices.",
+          "skip": "You need Salesforce depth, a long list of legacy integrations, or a CRM you can self-host."
+        },
+        {
+          "title": "Twenty",
+          "slugs": [
+            "twenty"
+          ],
+          "when": "You want a modern open-source CRM you can self-host, with paid cloud when you do not want the server.",
+          "skip": "You need Salesforce’s ISV catalog and finished enterprise controls. Twenty is earlier-stage."
+        },
+        {
+          "title": "EspoCRM",
+          "slugs": [
+            "espocrm"
+          ],
+          "when": "An SMB with a bit of IT wants a mature open-source CRM with custom entities.",
+          "skip": "You want a trendy UI or Salesforce’s accountant-and-admin ubiquity. You run the server if you self-host."
+        }
+      ]
+    },
+    "pricingCompare": {
+      "heading": "Salesforce vs alternatives: billing model and switching cost",
+      "intro": "Salesforce Sales Cloud is billed per user. Our notes call it expensive and complex and do not quote a Salesforce seat price. Close figures below are the catalog notes already on the Close card. Confirm every plan on the vendor site.",
+      "rows": [
+        {
+          "name": "Salesforce",
+          "billing": "Paid per user, by edition. Our notes describe Salesforce as powerful but expensive and complex. They do not quote a Salesforce seat price.",
+          "migration": "You already run the org. Leaving means exporting accounts, contacts, leads, and opportunities, then rebuilding objects and flows.",
+          "dealbreaker": "Cost and complexity for many SMBs. Admin is part of the product."
+        },
+        {
+          "name": "Close",
+          "slug": "close",
+          "billing": "Paid per user. Catalog notes: from $9/user/mo (Solo, annual) to $139 (Scale). No free plan. Calls and SMS billed at cost, about $0.02/min. Power dialer starts on Growth.",
+          "migration": "Move one pipeline first. Turn calling on after a week of volume shows the minute cost.",
+          "dealbreaker": "Not a Salesforce replacement for custom objects and the Salesforce ecosystem. About 100 native integrations."
+        },
+        {
+          "name": "Pipedrive",
+          "slug": "pipedrive",
+          "billing": "Paid per seat. Trial available. Our notes do not quote current Pipedrive seat prices.",
+          "migration": "Map pipelines and custom fields. Automations and activity history need a rebuild.",
+          "dealbreaker": "Not a full marketing or enterprise suite. Per-seat cost still adds up."
+        },
+        {
+          "name": "Attio",
+          "slug": "attio",
+          "billing": "Freemium / paid. Verify seat and enrichment pricing on Attio. This page does not list Attio’s dollar prices.",
+          "migration": "Rebuild the data model. Salesforce custom objects do not arrive as Attio objects.",
+          "dealbreaker": "Younger ecosystem. Not Salesforce-depth yet."
+        },
+        {
+          "name": "Twenty",
+          "slug": "twenty",
+          "billing": "Open source. Cloud offerings are emerging — check current plans. Self-host means you pay for infra.",
+          "migration": "You run the server if you self-host. Enterprise features are still catching up.",
+          "dealbreaker": "Early-stage versus Salesforce. Fewer ISV apps."
+        },
+        {
+          "name": "EspoCRM",
+          "slug": "espocrm",
+          "billing": "Open-source software free to self-host. Paid extensions, support, and hosted options exist.",
+          "migration": "Admin learning curve. Plan entity design before the import.",
+          "dealbreaker": "You run the server. UI is less trendy. Support is community or paid."
+        }
+      ]
+    },
+    "switchGuide": {
+      "heading": "Before you switch from Salesforce",
+      "intro": "These notes do not list a Salesforce exit fee. The cost is the next CRM’s seats, calling minutes, or server, plus the time to export records and rebuild what AppExchange and Flow were doing.",
+      "steps": [
+        {
+          "title": "Inventory editions, objects, and apps you actually use",
+          "body": "List Salesforce editions, custom objects, required fields, and AppExchange installs. Our notes do not quote Salesforce prices. Then map Close seats and calling, Pipedrive seats, or a self-hosted CRM plus a server."
+        },
+        {
+          "title": "Export accounts, contacts, leads, and opportunities",
+          "body": "Export the records you still need. Custom objects, flows, validation rules, and reports do not arrive as working Salesforce. Write the field map before the import, including which columns you will drop. Activities and email history need a separate check."
+        },
+        {
+          "title": "Move one team or one pipeline first",
+          "body": "Create pipelines and required fields in the new CRM, then import a slice of open opportunities. Keep Salesforce editable until reps can work a real week without falling back. That overlap is most of the migration cost."
+        },
+        {
+          "title": "Cut over new leads, then keep Salesforce readable",
+          "body": "Point forms, the sales inbox, and any dialer at the new CRM. If you move to Close, enable calling only after you know the minute cost and whether Growth is required for the power dialer. Keep Salesforce available until open deals have moved."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "What is a good Salesforce alternative?",
+        "answer": "Close, when an outbound SMB team wants calling and SMS without Salesforce complexity. Pipedrive, when reps live in a visual pipeline. Attio, for a flexible modern model. Twenty or EspoCRM, when you want to self-host."
+      },
+      {
+        "question": "How does Close pricing compare with Salesforce?",
+        "answer": "Close runs from $9 to $139 per user per month on annual billing, with no free plan, plus calling at about $0.02 per minute. Our Salesforce notes say expensive and complex and do not quote a seat price. Confirm both pricing pages."
+      },
+      {
+        "question": "Is there an open-source Salesforce alternative?",
+        "answer": "Twenty and EspoCRM. Twenty aims at a modern Salesforce-inspired CRM you can self-host. EspoCRM is the more mature open-source CRM with extensible entities. Neither is a Salesforce clone."
+      },
+      {
+        "question": "How do I switch from Salesforce?",
+        "answer": "Inventory objects and apps. Export accounts, contacts, leads, and opportunities. Rebuild custom fields and the automations you still use. Move one pipeline first, then keep Salesforce readable until open deals have moved."
+      },
+      {
+        "question": "When should I stay on Salesforce?",
+        "answer": "Stay when the org depends on Salesforce’s ecosystem, objects, or admin model, and switching cost outweighs a simpler CRM. Move when the work is outbound calling or a lighter pipeline, and Salesforce is more suite than the team uses."
       }
     ]
   },
-  {
+{
     "slug": "hubspot",
     "name": "HubSpot",
     "category": "Marketing",
@@ -686,7 +841,7 @@
       ]
     }
   },
-  {
+{
     "slug": "figma",
     "name": "Figma",
     "category": "Design",
@@ -816,7 +971,7 @@
     "name": "Zendesk",
     "category": "Support",
     "tagline": "Customer support and ticketing platform",
-    "description": "Zendesk is the enterprise helpdesk standard. Growing teams often switch to an open source Zendesk alternative they can self-host, or a simpler SMB SaaS desk.",
+    "description": "Zendesk is the enterprise helpdesk standard, billed as paid suites. Teams look for an open-source Zendesk alternative they can self-host, a simpler SMB desk, or an ecommerce helpdesk.",
     "website": "https://www.zendesk.com",
     "featured": true,
     "alternatives": [
@@ -857,7 +1012,7 @@
           "Overkill for B2B SaaS"
         ],
         "bestFor": "DTC/ecommerce brands on Shopify-like stacks.",
-        "pricingNotes": "Paid by ticket volume tiers \u2014 model cost on peak season."
+        "pricingNotes": "Paid by ticket volume tiers — model cost on peak season."
       },
       {
         "slug": "chatwoot",
@@ -914,7 +1069,7 @@
           "Plan options take time to map to seat counts"
         ],
         "bestFor": "SaaS products mixing support chat with lifecycle messaging.",
-        "pricingNotes": "Paid platforms \u2014 expect significant monthly spend vs Zendesk SMB."
+        "pricingNotes": "Paid platforms — expect significant monthly spend vs Zendesk SMB."
       },
       {
         "slug": "helpscout",
@@ -932,14 +1087,14 @@
           "Paid per user beyond the free tier",
           "AI Answers is a metered add-on"
         ],
-        "bestFor": "Comparison listing only \u2014 not a recommended switch. Ecommerce desks on this page point to Gorgias.",
+        "bestFor": "Comparison listing only — not a recommended switch. Ecommerce desks on this page point to Gorgias.",
         "pricingNotes": "Free up to 5 users. Annual: Standard $25, Plus $45, Pro $75 per user/mo. AI Answers ~$0.75 per resolution."
       }
     ],
-    "seoTitle": "Zendesk Alternative Open Source (2026): Chatwoot, FreeScout & Gorgias",
-    "seoDescription": "Need a Zendesk alternative open source \u2014 or an open source Zendesk alternative? Compare Chatwoot & FreeScout (self-host free), plus Freshdesk, Gorgias & Intercom \u2014 fair pricing notes.",
-    "h1": "Open source Zendesk alternatives (2026)",
-    "intro": "Looking for an open source Zendesk alternative? Chatwoot and FreeScout are free to self-host; Freshdesk covers SMB SaaS desks; Gorgias fits ecommerce / Shopify. Pick by job below, then use the comparison table for pricing and tradeoffs.",
+    "seoTitle": "Zendesk Alternatives (2026): Open Source, Gorgias & Switching Guide",
+    "seoDescription": "Leaving Zendesk? Compare per-agent suite billing with Gorgias ticket-volume pricing, Freshdesk for SMB desks, and Chatwoot or FreeScout to self-host — plus a migration checklist.",
+    "h1": "Zendesk alternatives (2026)",
+    "intro": "Teams leave Zendesk when the suite is more desk than the queue needs, when per-agent cost plus add-ons is hard to forecast, or when support is really a store. Chatwoot and FreeScout are the open-source Zendesk alternatives you can self-host. Gorgias fits ecommerce and Shopify. Freshdesk covers SMB tickets. Intercom fits chat and product messaging.",
     "ossSection": {
       "heading": "Open source Zendesk alternatives",
       "intro": "For an open source Zendesk alternative, start with Chatwoot (omnichannel engagement, MIT Community Edition) or FreeScout (lightweight shared inbox). Self-hosting means you own uptime and data; both also offer paid modules or managed cloud if you prefer not to run infra.",
@@ -951,19 +1106,170 @@
     "quickPicks": [
       {
         "useCase": "Open source / self-host (free)",
-        "pick": "Chatwoot or FreeScout"
-      },
-      {
-        "useCase": "Ticket helpdesk (SMB SaaS)",
-        "pick": "Freshdesk"
+        "pick": "Chatwoot or FreeScout",
+        "slugs": [
+          "chatwoot",
+          "free-scout"
+        ]
       },
       {
         "useCase": "Ecommerce / Shopify",
-        "pick": "Gorgias"
+        "pick": "Gorgias",
+        "slugs": [
+          "gorgias"
+        ]
+      },
+      {
+        "useCase": "Ticket helpdesk (SMB SaaS)",
+        "pick": "Freshdesk",
+        "slugs": [
+          "freshdesk"
+        ]
       },
       {
         "useCase": "Chat + product messaging",
-        "pick": "Intercom"
+        "pick": "Intercom",
+        "slugs": [
+          "intercom"
+        ]
+      }
+    ],
+    "verdict": "Stay on Zendesk when the org depends on the suite, marketplace, and admin model. Move to Gorgias when the queue is a Shopify or DTC store. Freshdesk fits a general SMB ticket desk. Chatwoot or FreeScout fit when you want an open-source Zendesk alternative you can host.",
+    "compareGuide": {
+      "heading": "Which Zendesk alternative fits",
+      "intro": "Same shortlist, different jobs. Our Zendesk notes do not quote a seat price. Confirm current plans on the vendor site.",
+      "rows": [
+        {
+          "title": "Gorgias",
+          "slugs": [
+            "gorgias"
+          ],
+          "when": "Support is a Shopify or DTC queue. Agents need order context and revenue-aware macros. Gorgias is paid by ticket volume, so peak season drives the bill.",
+          "skip": "The team is B2B SaaS, or you need Zendesk’s enterprise marketplace. Gorgias is a poor fit outside ecommerce."
+        },
+        {
+          "title": "Freshdesk",
+          "slugs": [
+            "freshdesk"
+          ],
+          "when": "You want a general SMB ticket desk priced per agent. Catalog notes: Growth from $19/agent/mo billed annually, Pro $55, Enterprise $89.",
+          "skip": "You need Zendesk’s marketplace depth, or skill-based routing and audit logs without moving to Freshdesk Enterprise."
+        },
+        {
+          "title": "Chatwoot",
+          "slugs": [
+            "chatwoot"
+          ],
+          "when": "You want an open-source customer engagement suite: self-host the MIT Community Edition, or use Chatwoot Cloud per agent.",
+          "skip": "You would rather not run upgrades, or you need Zendesk’s plugin catalog."
+        },
+        {
+          "title": "FreeScout",
+          "slugs": [
+            "free-scout"
+          ],
+          "when": "A small team wants a lightweight open-source shared inbox. The software is free; optional modules cost extra.",
+          "skip": "You need omnichannel enterprise routing or a hosted vendor to own uptime."
+        },
+        {
+          "title": "Intercom",
+          "slugs": [
+            "intercom"
+          ],
+          "when": "The work is conversational support mixed with product messaging, not a classic ticket factory.",
+          "skip": "You mainly need ticket queues and SLAs. Intercom is a different product shape, and our notes say premium pricing."
+        }
+      ]
+    },
+    "pricingCompare": {
+      "heading": "Zendesk vs alternatives: billing model and switching cost",
+      "intro": "Zendesk is billed as paid suites. Our notes do not quote a Zendesk seat price. Other figures appear only where the catalog already lists them. Confirm every plan on the vendor site.",
+      "rows": [
+        {
+          "name": "Zendesk",
+          "billing": "Paid suites, primarily per agent, plus add-ons. AI agents, when used, are billed by automated resolutions on Zendesk’s current pricing page. Our notes do not quote a Zendesk seat price.",
+          "migration": "You already run the suite. Leaving means exporting tickets, users, and macros, then rebuilding triggers and the help center.",
+          "dealbreaker": "Higher total cost at scale. More admin surface. Plans need careful mapping."
+        },
+        {
+          "name": "Gorgias",
+          "slug": "gorgias",
+          "billing": "Paid by ticket-volume tiers, not per agent. Model a peak month. AI Agent, when used, is billed per automated interaction on our notes.",
+          "migration": "Connect the store and remap channels. Rebuild macros around orders.",
+          "dealbreaker": "Niche outside ecommerce. Ticket volume can spike the bill."
+        },
+        {
+          "name": "Freshdesk",
+          "slug": "freshdesk",
+          "billing": "Paid per agent. Catalog notes: Growth from $19/agent/mo billed annually, Pro $55, Enterprise $89. Extra AI Agent sessions are an add-on.",
+          "migration": "Closer to a like-for-like ticket move than an ecommerce desk, but automations still need a rebuild.",
+          "dealbreaker": "Mid-market ceiling. Skill-based routing, sandbox, and audit logs sit on Enterprise."
+        },
+        {
+          "name": "Chatwoot",
+          "slug": "chatwoot",
+          "billing": "MIT Community Edition free to self-host. Chatwoot Cloud: Hacker $0 for 2 agents; Startups $19, Business $39, Enterprise $99 per agent/mo billed annually.",
+          "migration": "Self-host means you own uptime. Cloud is a normal SaaS cutover.",
+          "dealbreaker": "Smaller plugin ecosystem than Zendesk. Enterprise controls often need paid Cloud."
+        },
+        {
+          "name": "FreeScout",
+          "slug": "free-scout",
+          "billing": "Free open-source software. Optional paid modules. You host it.",
+          "migration": "Stand up a server and import the inbox you still need.",
+          "dealbreaker": "Fewer enterprise features. Module model. Smaller vendor backing."
+        },
+        {
+          "name": "Intercom",
+          "slug": "intercom",
+          "billing": "Paid platform. Our notes say premium pricing versus classic helpdesk tools. Confirm current seat and usage terms on Intercom.",
+          "migration": "Rebuild the messenger and help content. Zendesk tickets do not become Intercom conversations by themselves.",
+          "dealbreaker": "More chat and product-messaging oriented than ticket queues."
+        }
+      ]
+    },
+    "switchGuide": {
+      "heading": "Before you switch from Zendesk",
+      "intro": "These notes do not list a Zendesk exit fee. The cost is the next suite, ticket tier, or server, plus the time to export history and rebuild what marketplace apps were doing.",
+      "steps": [
+        {
+          "title": "Export tickets, users, and macros",
+          "body": "Export tickets, users, organizations, and the macros agents still use. Plan to rebuild triggers, automations, SLAs, and help-center articles. Ticket comments and attachments need a spot check after import."
+        },
+        {
+          "title": "List marketplace apps and channels that will not transfer",
+          "body": "Zendesk apps do not arrive as working installs on the next desk. Write down chat, talk, social, and any custom integrations. If you move to Gorgias, reconnect Shopify or the store platform so order context returns."
+        },
+        {
+          "title": "Map the next bill against a peak month",
+          "body": "Write down Zendesk products and agent seats. Then map Gorgias ticket volume, Freshdesk per-agent plans, Chatwoot Cloud per agent, or FreeScout as software plus hosting. Confirm current plans on each vendor site."
+        },
+        {
+          "title": "Move one brand or channel, then keep Zendesk readable",
+          "body": "Cut over a slice of traffic first. Keep Zendesk editable until agents can close a normal day in the new desk. Then keep Zendesk available for search until open tickets are closed or moved."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "What is a good Zendesk alternative?",
+        "answer": "Gorgias, when the queue is ecommerce. Freshdesk, when you want a simpler SMB ticket desk. Chatwoot or FreeScout, when you want an open-source Zendesk alternative you can host. Intercom, when the work is chat and product messaging."
+      },
+      {
+        "question": "What is an open-source Zendesk alternative?",
+        "answer": "Chatwoot and FreeScout. Chatwoot is the omnichannel suite, with a self-host Community Edition or paid cloud. FreeScout is the lighter shared inbox. Self-hosting means you run the server."
+      },
+      {
+        "question": "How does Gorgias pricing compare with Zendesk?",
+        "answer": "Gorgias is paid by ticket volume. Zendesk is paid suites — compare agent and add-on totals on Zendesk’s pricing page. Our notes do not list a Zendesk seat price. Confirm both sites."
+      },
+      {
+        "question": "How do I switch from Zendesk?",
+        "answer": "Export tickets, users, and macros. Rebuild triggers, SLAs, and the help center. Marketplace apps do not transfer as working installs. Move one channel first, then keep Zendesk readable until open tickets have moved."
+      },
+      {
+        "question": "When should I stay on Zendesk?",
+        "answer": "Stay when the team depends on Zendesk’s suite, marketplace, or admin model, and the bill matches that work. Move when the suite is more desk than you use, when the queue is a store, or when you want software you can host."
       }
     ]
   },
@@ -972,13 +1278,13 @@
     "name": "Freshdesk",
     "category": "Support",
     "tagline": "SMB helpdesk with ticketing and AI agent sessions",
-    "description": "Freshdesk is a common Zendesk alternative for growing support teams. Buyers also compare open-source desks, calmer shared inboxes, and chat-first tools.",
+    "description": "Freshdesk bills per agent and fits a general SMB ticket desk. Teams leave when the queue is really a store, when they want software they can host, or when they have outgrown the mid-market ceiling.",
     "website": "https://www.freshworks.com/freshdesk/",
     "featured": false,
-    "seoTitle": "Best Freshdesk Alternatives 2026 \u2014 Tickets & OSS",
-    "seoDescription": "Looking for a Freshdesk alternative? Compare Zendesk, Chatwoot, FreeScout, Intercom & Gorgias \u2014 enterprise tickets, ecommerce, open source.",
-    "h1": "Best Freshdesk alternatives (2026)",
-    "intro": "Freshdesk sits in the mid-market ticket lane. Closest enterprise upgrade is Zendesk; Chatwoot and FreeScout cover open-source; Gorgias fits ecommerce. Pick by job below, then use the comparison table for pricing and tradeoffs.",
+    "seoTitle": "Freshdesk Alternatives (2026): Pricing Models & Switching Guide",
+    "seoDescription": "Leaving Freshdesk? Compare per-agent vs ticket-volume billing, Gorgias for Shopify queues, Zendesk for enterprise tickets, and open-source desks — plus a migration checklist.",
+    "h1": "Freshdesk alternatives (2026)",
+    "intro": "Teams leave Freshdesk for three common reasons: the bill grows with every agent seat, ecommerce work needs order context a general desk does not carry, or the team wants an open-source inbox they can host. We map each job below. Gorgias is the ecommerce desk on this page. Zendesk is the enterprise ticket upgrade. Chatwoot and FreeScout are the self-host options.",
     "ossSection": {
       "heading": "Open-source Freshdesk alternatives",
       "intro": "Chatwoot covers omnichannel engagement; FreeScout is a lighter shared-inbox desk you can self-host.",
@@ -988,6 +1294,25 @@
       ]
     },
     "alternatives": [
+      {
+        "slug": "gorgias-fd",
+        "name": "Gorgias",
+        "oneLiner": "Helpdesk built for ecommerce brands.",
+        "pricing": "paid",
+        "website": "https://www.gorgias.com",
+        "pros": [
+          "Shopify-deep workflows",
+          "Revenue-aware macros",
+          "Ecommerce channels"
+        ],
+        "cons": [
+          "Niche outside ecommerce",
+          "Price scales with tickets",
+          "Overkill for B2B SaaS"
+        ],
+        "bestFor": "DTC brands on Shopify-like stacks.",
+        "pricingNotes": "Paid by ticket volume tiers — model cost on peak season."
+      },
       {
         "slug": "zendesk-fd",
         "name": "Zendesk",
@@ -1004,8 +1329,8 @@
           "More admin surface",
           "Plans need careful mapping"
         ],
-        "bestFor": "Support orgs that outgrew Freshdesk\u2019s mid-market ceiling.",
-        "pricingNotes": "Paid suites \u2014 compare agent + add-on totals on Zendesk\u2019s pricing page."
+        "bestFor": "Support orgs that outgrew Freshdesk’s mid-market ceiling.",
+        "pricingNotes": "Paid suites — compare agent + add-on totals on Zendesk’s pricing page."
       },
       {
         "slug": "chatwoot-fd",
@@ -1062,26 +1387,7 @@
           "Complex plan mapping"
         ],
         "bestFor": "SaaS products mixing support chat with lifecycle messaging.",
-        "pricingNotes": "Paid platforms \u2014 expect higher monthly spend than Freshdesk Growth."
-      },
-      {
-        "slug": "gorgias-fd",
-        "name": "Gorgias",
-        "oneLiner": "Helpdesk built for ecommerce brands.",
-        "pricing": "paid",
-        "website": "https://www.gorgias.com",
-        "pros": [
-          "Shopify-deep workflows",
-          "Revenue-aware macros",
-          "Ecommerce channels"
-        ],
-        "cons": [
-          "Niche outside ecommerce",
-          "Price scales with tickets",
-          "Overkill for B2B SaaS"
-        ],
-        "bestFor": "DTC brands on Shopify-like stacks.",
-        "pricingNotes": "Paid by ticket volume tiers \u2014 model cost on peak season."
+        "pricingNotes": "Paid platforms — expect higher monthly spend than Freshdesk Growth."
       },
       {
         "slug": "helpscout-fd",
@@ -1099,30 +1405,181 @@
           "AI Answers metered",
           "Less ticket-factory feel"
         ],
-        "bestFor": "Comparison listing only \u2014 not a recommended switch. Ecommerce desks on this page point to Gorgias.",
+        "bestFor": "Comparison listing only — not a recommended switch. Ecommerce desks on this page point to Gorgias.",
         "pricingNotes": "Free up to 5 users. Annual Standard $25 / Plus $45 / Pro $75 per user/mo."
       }
     ],
     "quickPicks": [
       {
+        "useCase": "Ecommerce / Shopify",
+        "pick": "Gorgias",
+        "slugs": [
+          "gorgias-fd"
+        ]
+      },
+      {
         "useCase": "Enterprise ticket upgrade",
-        "pick": "Zendesk"
+        "pick": "Zendesk",
+        "slugs": [
+          "zendesk-fd"
+        ]
       },
       {
         "useCase": "Open source / self-host",
-        "pick": "Chatwoot or FreeScout"
+        "pick": "Chatwoot or FreeScout",
+        "slugs": [
+          "chatwoot-fd",
+          "freescout-fd"
+        ]
       },
       {
         "useCase": "Chat + product messaging",
-        "pick": "Intercom"
+        "pick": "Intercom",
+        "slugs": [
+          "intercom-fd"
+        ]
+      }
+    ],
+    "verdict": "Stay on Freshdesk when the work is general tickets and per-agent pricing matches the roster. Move to Gorgias when agents live in Shopify orders, refunds, and storefront channels. Move to Zendesk when you need a larger marketplace and enterprise admin. Chatwoot or FreeScout fit when you want to host the desk yourself.",
+    "compareGuide": {
+      "heading": "Which Freshdesk alternative fits",
+      "intro": "Same shortlist, different jobs. Billing notes below describe the model. Confirm current plans on the vendor site before you switch.",
+      "rows": [
+        {
+          "title": "Gorgias",
+          "slugs": [
+            "gorgias-fd"
+          ],
+          "when": "The queue is a store: orders, shipping, refunds, and Shopify-deep macros. Gorgias is paid by ticket volume, so the bill follows peak season more than headcount.",
+          "skip": "The product is B2B SaaS and agents do not work from a storefront. Gorgias is a poor fit outside ecommerce, and ticket volume can outrun a per-agent bill in a busy month."
+        },
+        {
+          "title": "Zendesk",
+          "slugs": [
+            "zendesk-fd"
+          ],
+          "when": "You have outgrown Freshdesk’s mid-market ceiling and need a mature ticket suite with a large marketplace. Zendesk is a paid suite; our notes do not quote a seat price.",
+          "skip": "You wanted a cheaper general desk. Zendesk usually means more admin surface and a higher total cost at scale."
+        },
+        {
+          "title": "Chatwoot",
+          "slugs": [
+            "chatwoot-fd"
+          ],
+          "when": "You want an open-source omnichannel inbox you can self-host, or Chatwoot Cloud if you do not want the server. Community Edition is free software; cloud plans are per agent.",
+          "skip": "Nobody on the team will run upgrades, or you need Freshdesk’s familiar ticket factory and day-pass model."
+        },
+        {
+          "title": "FreeScout",
+          "slugs": [
+            "freescout-fd"
+          ],
+          "when": "A small team wants a lightweight open-source shared inbox. The software is free; optional modules cost extra; you host it.",
+          "skip": "You need omnichannel routing, a large marketplace, or a hosted vendor to own uptime."
+        },
+        {
+          "title": "Intercom",
+          "slugs": [
+            "intercom-fd"
+          ],
+          "when": "Tickets are not the center of the work. You want chat and product messaging for a SaaS product.",
+          "skip": "You mainly need a ticket queue. Intercom is a different product shape, and our notes say to expect higher spend than Freshdesk Growth."
+        }
+      ]
+    },
+    "pricingCompare": {
+      "heading": "Freshdesk vs alternatives: billing model and switching cost",
+      "intro": "We compare how the bill is shaped, how hard the move is, and the dealbreaker. Dollar figures appear only where our catalog notes already list them. Confirm every plan on the vendor site.",
+      "rows": [
+        {
+          "name": "Freshdesk",
+          "billing": "Paid per agent. Catalog notes: Growth from $19/agent/mo billed annually, Pro $55, Enterprise $89. Extra Freddy AI Agent sessions are an add-on. A time-limited Free Program may appear in-app.",
+          "migration": "You already run the desk. Leaving means exporting tickets, contacts, and macros, then rebuilding automations.",
+          "dealbreaker": "Skill-based routing, sandbox, and audit logs sit on Enterprise. Per-agent cost climbs as the roster grows."
+        },
+        {
+          "name": "Gorgias",
+          "slug": "gorgias-fd",
+          "billing": "Paid by ticket-volume tiers, not per agent. Model a peak month. AI Agent, when used, is billed per automated interaction on our notes.",
+          "migration": "Connect the store, rebuild macros around orders, and remap email, chat, and social channels.",
+          "dealbreaker": "Niche outside ecommerce. Overkill for B2B SaaS."
+        },
+        {
+          "name": "Zendesk",
+          "slug": "zendesk-fd",
+          "billing": "Paid suites. Compare agent seats plus add-ons on Zendesk’s pricing page. Our notes do not quote a Zendesk seat price.",
+          "migration": "Heavier admin setup. Marketplace apps and triggers need remapping.",
+          "dealbreaker": "Higher total cost at scale, and more to administer than Freshdesk."
+        },
+        {
+          "name": "Chatwoot",
+          "slug": "chatwoot-fd",
+          "billing": "Self-host the MIT Community Edition (you pay for infra) or Chatwoot Cloud per agent. Catalog notes list cloud Hacker $0, then Startups, Business, and Enterprise per agent.",
+          "migration": "Self-host means you own uptime. Cloud is closer to a normal SaaS cutover.",
+          "dealbreaker": "Smaller marketplace than Freshdesk. Enterprise extras sit on paid tiers."
+        },
+        {
+          "name": "FreeScout",
+          "slug": "freescout-fd",
+          "billing": "Free open-source software. Optional paid modules. You host it.",
+          "migration": "Stand up a server, then import the inbox you still need.",
+          "dealbreaker": "Fewer enterprise features and a module-based product."
+        },
+        {
+          "name": "Intercom",
+          "slug": "intercom-fd",
+          "billing": "Paid platform. Our notes say to expect higher monthly spend than Freshdesk Growth. Confirm current seat and usage terms on Intercom.",
+          "migration": "Rebuild the messenger, tours, and help content. Ticket history does not become Intercom conversations by itself.",
+          "dealbreaker": "Different philosophy from a ticket queue. Complex plan mapping."
+        }
+      ]
+    },
+    "switchGuide": {
+      "heading": "Before you switch from Freshdesk",
+      "intro": "These notes do not list a Freshdesk exit fee. The cost is the next desk’s agents, tickets, or server, plus the time to export history and rebuild what a CSV cannot carry.",
+      "steps": [
+        {
+          "title": "Export tickets, contacts, and the macros agents still use",
+          "body": "Export tickets and contacts from Freshdesk. Save the canned responses and scenario automations people actually run. Plan to rebuild SLAs, dispatch rules, and the knowledge base. Attachments and private notes need a spot check after import."
+        },
+        {
+          "title": "Map the next bill before you cancel seats",
+          "body": "Write down Freshdesk agents, Omni vs email-first, and any AI session packs. Then map the replacement: Gorgias by ticket volume against a peak month, Zendesk as a paid suite, Chatwoot Cloud per agent, or FreeScout as software plus hosting. Confirm current plans on each vendor site."
+        },
+        {
+          "title": "Reconnect channels and store apps",
+          "body": "Point support email, chat widgets, and social inboxes at the new desk. If you move to Gorgias, reconnect Shopify or the store platform so order context returns. Marketplace apps from Freshdesk do not arrive as working installs."
+        },
+        {
+          "title": "Run both desks through a real week",
+          "body": "Send a slice of new tickets to the new desk. Keep Freshdesk editable until agents can close a normal day without falling back. Then keep Freshdesk readable for search until open tickets are closed or moved."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "What is a good Freshdesk alternative?",
+        "answer": "Gorgias, when the queue is ecommerce and Shopify. Zendesk, when you need an enterprise ticket suite. Chatwoot or FreeScout, when you want an open-source desk you can host. Match the job before you migrate tickets."
       },
       {
-        "useCase": "Ecommerce / Shopify",
-        "pick": "Gorgias"
+        "question": "How does Gorgias pricing compare with Freshdesk?",
+        "answer": "Freshdesk is paid per agent. Our catalog notes list Growth from $19/agent/mo billed annually, with Pro and Enterprise higher. Gorgias is paid by ticket volume, so a seasonal spike shows up on the invoice. Confirm both pricing pages."
+      },
+      {
+        "question": "Is there an open-source Freshdesk alternative?",
+        "answer": "Chatwoot and FreeScout. Chatwoot is the omnichannel suite, with a self-host Community Edition or paid cloud. FreeScout is the lighter shared inbox. Self-hosting means you run the server."
+      },
+      {
+        "question": "How do I switch from Freshdesk?",
+        "answer": "Export tickets, contacts, and macros. Rebuild automations and the knowledge base. Reconnect email, chat, and any store apps. Run both desks for a real week, then keep Freshdesk readable until open tickets have moved."
+      },
+      {
+        "question": "When should I stay on Freshdesk?",
+        "answer": "Stay when the work is general tickets, the per-agent bill matches the roster, and you do not need Shopify-deep macros or a self-hosted desk. Move when the queue is a store, when you have outgrown the mid-market ceiling, or when you want software you can host."
       }
     ]
   },
-  {
+{
     "slug": "help-scout",
     "name": "Help Scout",
     "category": "Support",
@@ -1281,7 +1738,7 @@
       }
     ]
   },
-  {
+{
     "slug": "airtable",
     "name": "Airtable",
     "category": "Databases",
@@ -1545,7 +2002,7 @@
       }
     ]
   },
-  {
+{
     "slug": "nocodb",
     "name": "NocoDB",
     "category": "Databases",
@@ -1709,7 +2166,7 @@
       }
     ]
   },
-  {
+{
     "slug": "google-analytics",
     "name": "Google Analytics",
     "category": "Analytics",
@@ -1839,13 +2296,13 @@
     "name": "Mailchimp",
     "category": "Email Marketing",
     "tagline": "Email marketing and automation platform",
-    "description": "Mailchimp raised prices and cut free tiers. Creators and startups often move to cheaper ESPs or self-hosted newsletter tools.",
+    "description": "Mailchimp is a general email marketing platform. Teams look elsewhere when contact-list billing climbs, free tiers shrink, or the job is a newsletter rather than a full ESP.",
     "website": "https://mailchimp.com",
     "featured": true,
-    "seoTitle": "Mailchimp Alternatives (2026): MailerLite, beehiiv & Kit",
-    "seoDescription": "Looking for Mailchimp alternatives? Compare MailerLite, beehiiv, Kit, Buttondown, Listmonk & Resend \u2014 cheaper email, newsletters, OSS lists, developer APIs.",
+    "seoTitle": "Mailchimp Alternatives (2026): Contact Billing, MailerLite & beehiiv",
+    "seoDescription": "Leaving Mailchimp? Compare contact-list billing with MailerLite for SMB email and beehiiv for newsletters, plus a checklist for exporting lists, automations, and signup forms.",
     "h1": "Mailchimp alternatives (2026)",
-    "intro": "Looking for Mailchimp alternatives? MailerLite fits simpler cheaper SMB email; beehiiv targets newsletter growth and monetization; Kit covers creator sequences; Buttondown stays calm for indie writers; Listmonk and Mautic cover self-host; Resend fits developer email APIs. Brevo stays a plain listing for send-based email + SMS. Pick by job below, then use the comparison table for pricing and tradeoffs.",
+    "intro": "Teams leave Mailchimp when the bill follows stored contacts, when the suite is more than a small list needs, or when the product is a newsletter rather than a marketing ESP. MailerLite is the simpler SMB email pick on this page. beehiiv is the newsletter growth and monetization pick. Kit, Buttondown, Listmonk, Mautic, and Resend cover other jobs.",
     "ossSection": {
       "heading": "Open-source Mailchimp alternatives",
       "intro": "Listmonk is a fast self-hosted newsletter stack; Mautic covers broader marketing automation (campaigns, segments, landing pages) you run yourself.",
@@ -1855,45 +2312,6 @@
       ]
     },
     "alternatives": [
-      {
-        "slug": "buttondown",
-        "name": "Buttondown",
-        "oneLiner": "Simple, writer-friendly newsletter platform for indie creators.",
-        "pricing": "freemium",
-        "website": "https://buttondown.com",
-        "pros": [
-          "Writer-friendly",
-          "Markdown-native",
-          "Simple pricing"
-        ],
-        "cons": [
-          "Not a full marketing suite",
-          "Fewer enterprise features",
-          "Smaller than Kit/beehiiv"
-        ],
-        "bestFor": "Indie writers who want a calm newsletter tool.",
-        "pricingNotes": "Free tier for small lists; paid as subscribers grow."
-      },
-      {
-        "slug": "convertkit",
-        "name": "Kit (ConvertKit)",
-        "oneLiner": "Creator-focused email marketing with automations.",
-        "pricing": "freemium",
-        "website": "https://kit.com",
-        "pros": [
-          "Free plan up to 10,000 subscribers",
-          "Sell digital products and paid newsletters, even on the Free plan",
-          "Creator Network recommendations for list growth",
-          "Creator-focused tagging, sequences and visual automations"
-        ],
-        "cons": [
-          "Visual automations and email sequences require a paid plan",
-          "Email-first: no built-in SMS or sales CRM",
-          "Paid plans are priced by subscriber tier and step up automatically as your list grows"
-        ],
-        "bestFor": "Creators and course sellers nurturing an audience.",
-        "pricingNotes": "Free plan up to 10,000 subscribers with unlimited broadcasts, forms and landing pages. Automations and sequences need Creator, from $39/mo for 1,000 subscribers."
-      },
       {
         "slug": "mailerlite",
         "name": "MailerLite",
@@ -1935,6 +2353,45 @@
         "pricingNotes": "Free up to 2,500 subscribers with unlimited sends. Lite from $49/mo, Pro $95/mo (annual, 1,000 subs). 0% cut of paid-subscription revenue."
       },
       {
+        "slug": "convertkit",
+        "name": "Kit (ConvertKit)",
+        "oneLiner": "Creator-focused email marketing with automations.",
+        "pricing": "freemium",
+        "website": "https://kit.com",
+        "pros": [
+          "Free plan up to 10,000 subscribers",
+          "Sell digital products and paid newsletters, even on the Free plan",
+          "Creator Network recommendations for list growth",
+          "Creator-focused tagging, sequences and visual automations"
+        ],
+        "cons": [
+          "Visual automations and email sequences require a paid plan",
+          "Email-first: no built-in SMS or sales CRM",
+          "Paid plans are priced by subscriber tier and step up automatically as your list grows"
+        ],
+        "bestFor": "Creators and course sellers nurturing an audience.",
+        "pricingNotes": "Free plan up to 10,000 subscribers with unlimited broadcasts, forms and landing pages. Automations and sequences need Creator, from $39/mo for 1,000 subscribers."
+      },
+      {
+        "slug": "buttondown",
+        "name": "Buttondown",
+        "oneLiner": "Simple, writer-friendly newsletter platform for indie creators.",
+        "pricing": "freemium",
+        "website": "https://buttondown.com",
+        "pros": [
+          "Writer-friendly",
+          "Markdown-native",
+          "Simple pricing"
+        ],
+        "cons": [
+          "Not a full marketing suite",
+          "Fewer enterprise features",
+          "Smaller than Kit/beehiiv"
+        ],
+        "bestFor": "Indie writers who want a calm newsletter tool.",
+        "pricingNotes": "Free tier for small lists; paid as subscribers grow."
+      },
+      {
         "slug": "listmonk-mc",
         "name": "Listmonk",
         "oneLiner": "Self-hosted high-performance newsletter and mailing lists.",
@@ -1954,22 +2411,23 @@
         "pricingNotes": "Free software; budget for SMTP (SES, Postmark, etc.)."
       },
       {
-        "slug": "brevo-mc",
-        "name": "Brevo",
-        "oneLiner": "Email + SMS marketing with a generous free tier.",
-        "pricing": "freemium",
-        "website": "https://www.brevo.com",
+        "slug": "mautic-mailchimp",
+        "name": "Mautic",
+        "oneLiner": "Open-source marketing automation: emails, segments, campaigns and landing pages.",
+        "pricing": "oss",
+        "website": "https://www.mautic.org",
         "pros": [
-          "Email + SMS under one roof",
-          "Solid free tier",
-          "Priced by emails sent, not contacts stored (store up to 100k contacts free)"
+          "Campaign builder with multi-step automation",
+          "Self-host = full data ownership",
+          "No per-contact SaaS pricing"
         ],
         "cons": [
-          "Phone support only on Professional and above",
-          "Free and Starter automations are capped at 2,000 contacts; unlimited from Standard"
+          "Needs PHP/server skills to self-host",
+          "Steeper learning curve than hosted email tools",
+          "You manage sending infrastructure and deliverability"
         ],
-        "bestFor": "Senders leaving Mailchimp for better price/performance.",
-        "pricingNotes": "Free forever: 300 emails/day, up to 100,000 contacts. Paid plans priced by monthly email volume; SMS credits sold separately."
+        "bestFor": "Technical teams wanting Mailchimp-style campaigns plus automation on their own servers.",
+        "pricingNotes": "Open source and free; you pay for hosting and an email sending service, or a third-party managed Mautic host."
       },
       {
         "slug": "resend",
@@ -1991,57 +2449,217 @@
         "pricingNotes": "Freemium API usage; paid as volume grows."
       },
       {
-        "slug": "mautic-mailchimp",
-        "name": "Mautic",
-        "oneLiner": "Open-source marketing automation: emails, segments, campaigns and landing pages.",
-        "pricing": "oss",
-        "website": "https://www.mautic.org",
+        "slug": "brevo-mc",
+        "name": "Brevo",
+        "oneLiner": "Email + SMS marketing with a generous free tier.",
+        "pricing": "freemium",
+        "website": "https://www.brevo.com",
         "pros": [
-          "Campaign builder with multi-step automation",
-          "Self-host = full data ownership",
-          "No per-contact SaaS pricing"
+          "Email + SMS under one roof",
+          "Solid free tier",
+          "Priced by emails sent, not contacts stored (store up to 100k contacts free)"
         ],
         "cons": [
-          "Needs PHP/server skills to self-host",
-          "Steeper learning curve than hosted email tools",
-          "You manage sending infrastructure and deliverability"
+          "Phone support only on Professional and above",
+          "Free and Starter automations are capped at 2,000 contacts; unlimited from Standard"
         ],
-        "bestFor": "Technical teams wanting Mailchimp-style campaigns plus automation on their own servers.",
-        "pricingNotes": "Open source and free; you pay for hosting and an email sending service, or a third-party managed Mautic host."
+        "bestFor": "Comparison listing only — not a recommended switch. SMB email on this page points to MailerLite; newsletters point to beehiiv.",
+        "pricingNotes": "Free forever: 300 emails/day, up to 100,000 contacts. Paid plans priced by monthly email volume; SMS credits sold separately."
       }
     ],
     "quickPicks": [
       {
         "useCase": "Cheaper SMB email + automation",
-        "pick": "MailerLite"
+        "pick": "MailerLite",
+        "slugs": [
+          "mailerlite"
+        ]
       },
       {
         "useCase": "Newsletter growth & monetization",
-        "pick": "beehiiv"
+        "pick": "beehiiv",
+        "slugs": [
+          "beehiiv"
+        ]
       },
       {
         "useCase": "Creator sequences & products",
-        "pick": "Kit"
+        "pick": "Kit",
+        "slugs": [
+          "convertkit"
+        ]
       },
       {
         "useCase": "Calm indie newsletter",
-        "pick": "Buttondown"
+        "pick": "Buttondown",
+        "slugs": [
+          "buttondown"
+        ]
       },
       {
         "useCase": "Self-host mailing lists",
-        "pick": "Listmonk"
+        "pick": "Listmonk",
+        "slugs": [
+          "listmonk-mc"
+        ]
       },
       {
         "useCase": "Developer email API",
-        "pick": "Resend"
+        "pick": "Resend",
+        "slugs": [
+          "resend"
+        ]
+      }
+    ],
+    "verdict": "Stay on Mailchimp when automations and integrations already match the work. Move to MailerLite for simpler cheaper SMB email. Move to beehiiv when the job is a newsletter with growth tools and paid subscriptions. Self-host Listmonk or Mautic only if someone will run sending infrastructure.",
+    "compareGuide": {
+      "heading": "Which Mailchimp alternative fits",
+      "intro": "Same shortlist, different jobs. Confirm current list-size pricing on each vendor site before you move an audience.",
+      "rows": [
+        {
+          "title": "MailerLite",
+          "slugs": [
+            "mailerlite"
+          ],
+          "when": "You want simpler SMB email, landing pages, and automations. Catalog notes: free for 250 subscribers and 2,500 emails/mo; Comfort from $12/mo; Power from $25/mo. Paid plans still step up as the list grows.",
+          "skip": "You need enterprise ESP depth MailerLite’s card says is thinner, or the free cap of 250 subscribers is already too small."
+        },
+        {
+          "title": "beehiiv",
+          "slugs": [
+            "beehiiv"
+          ],
+          "when": "The product is a newsletter. Catalog notes: free up to 2,500 subscribers with unlimited sends; Lite from $49/mo and Pro $95/mo on annual billing at 1,000 subscribers; 0% take rate on paid subscriptions.",
+          "skip": "You need SMS, transactional email, or a general marketing ESP. Automations and paid subscriptions need Lite. Branding removal needs Pro."
+        },
+        {
+          "title": "Kit",
+          "slugs": [
+            "convertkit"
+          ],
+          "when": "Creators want tagging, sequences, and digital products. Catalog notes: free plan up to 10,000 subscribers; automations need a paid plan.",
+          "skip": "You want SMS or a sales CRM in the same tool. Paid plans step up as the list grows."
+        },
+        {
+          "title": "Buttondown",
+          "slugs": [
+            "buttondown"
+          ],
+          "when": "An indie writer wants a calm, Markdown-friendly newsletter.",
+          "skip": "You need a full marketing suite or enterprise ESP features."
+        },
+        {
+          "title": "Listmonk or Mautic",
+          "slugs": [
+            "listmonk-mc",
+            "mautic-mailchimp"
+          ],
+          "when": "A technical team will self-host. Listmonk is the fast mailing-list stack. Mautic covers broader campaign automation. You pay for hosting and an SMTP or sending service.",
+          "skip": "Nobody will manage bounces, DKIM, and deliverability. Hosted Mailchimp still wins when you want that done for you."
+        },
+        {
+          "title": "Resend",
+          "slugs": [
+            "resend"
+          ],
+          "when": "Developers send product email from code, including transactional plus broadcast.",
+          "skip": "Marketers need a drag-and-drop ESP. Resend needs engineering involvement."
+        }
+      ]
+    },
+    "pricingCompare": {
+      "heading": "Mailchimp vs alternatives: billing model and switching cost",
+      "intro": "Mailchimp bills marketing plans by contacts stored. Our notes do not quote current Mailchimp plan prices. Partner figures below are the catalog notes already on those cards. Confirm every plan on the vendor site.",
+      "rows": [
+        {
+          "name": "Mailchimp",
+          "billing": "Paid marketing plans are priced by contact count, with send limits tied to that tier. Subscribed, unsubscribed, and non-subscribed contacts can all count. Our notes say prices rose and free tiers were cut; they do not quote current Mailchimp prices.",
+          "migration": "You already hold the audience. Leaving means exporting contacts with consent fields, then rebuilding automations and forms.",
+          "dealbreaker": "Contact-list billing grows even when send volume is modest. The suite can be more than a small list needs."
+        },
+        {
+          "name": "MailerLite",
+          "slug": "mailerlite",
+          "billing": "Freemium, priced by active subscribers. Catalog notes: free for 250 subscribers and 2,500 emails/mo; Comfort from $12/mo; Power from $25/mo.",
+          "migration": "Import the list, rebuild automations and landing pages, and replace signup forms.",
+          "dealbreaker": "Fewer enterprise ESP features. Free plan capped at 250 subscribers. List size drives plan jumps."
+        },
+        {
+          "name": "beehiiv",
+          "slug": "beehiiv",
+          "billing": "Freemium, priced by subscribers. Catalog notes: free up to 2,500 subscribers with unlimited sends; Lite from $49/mo; Pro $95/mo (annual, 1,000 subs). 0% take rate on paid subscriptions.",
+          "migration": "Import readers, rebuild the archive and subscribe forms, and set up paid subscriptions again if you use them.",
+          "dealbreaker": "Newsletter-first. No SMS or transactional email. Automations and paid subscriptions need Lite."
+        },
+        {
+          "name": "Kit",
+          "slug": "convertkit",
+          "billing": "Freemium, priced by subscriber tier. Catalog notes: free plan up to 10,000 subscribers; automations and sequences need Creator, from $39/mo for 1,000 subscribers.",
+          "migration": "Rebuild tags, sequences, and product checkout. Forms need new embeds.",
+          "dealbreaker": "Email-first. Visual automations sit on paid plans."
+        },
+        {
+          "name": "Listmonk",
+          "slug": "listmonk-mc",
+          "billing": "Free self-hosted software. You pay for a server and an SMTP or sending service.",
+          "migration": "Stand up the app, configure sending, then import lists.",
+          "dealbreaker": "No managed deliverability. Sparse non-dev UX."
+        },
+        {
+          "name": "Mautic",
+          "slug": "mautic-mailchimp",
+          "billing": "Open source and free. You pay for hosting and sending, or a managed Mautic host.",
+          "migration": "Needs PHP/server skills. Campaigns and landing pages are rebuilt, not imported as Mailchimp objects.",
+          "dealbreaker": "Steeper learning curve than a hosted ESP. You manage deliverability."
+        }
+      ]
+    },
+    "switchGuide": {
+      "heading": "Before you switch from Mailchimp",
+      "intro": "These notes do not list a Mailchimp exit fee. The cost is the next list-size plan, plus the time to export consent, rebuild automations, and warm a new sending domain.",
+      "steps": [
+        {
+          "title": "Export audiences with consent fields intact",
+          "body": "Export each audience, including status, tags, and signup source. Clean unsubscribed and cleaned contacts before you import so the next tool’s subscriber count matches who you can actually mail. Keep a copy of the export until the new list has sent a normal campaign."
+        },
+        {
+          "title": "List automations, templates, and forms that will not transfer",
+          "body": "Customer journeys, templates, landing pages, and embedded signup forms need to be rebuilt. Historical campaign reports stay in Mailchimp. Write down the journeys that still earn their keep so you do not recreate dead ones."
+        },
+        {
+          "title": "Authenticate the new domain and warm a slice of the list",
+          "body": "Set SPF, DKIM, and DMARC on the new sender. Import an engaged slice first and send one real campaign. A cold domain plus a full-list blast is how migrations land in spam."
+        },
+        {
+          "title": "Cut over forms, then keep Mailchimp readable",
+          "body": "Point website forms, pop-ups, and checkout opt-ins at the new tool. Keep Mailchimp available for search until the audience and the automations you still need have moved."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "What is a good Mailchimp alternative?",
+        "answer": "MailerLite, when you want simpler SMB email and automations. beehiiv, when the job is a newsletter with growth tools and paid subscriptions. Kit fits creator sequences. Listmonk or Mautic fit teams that will self-host."
       },
       {
-        "useCase": "Email + SMS (plain listing)",
-        "pick": "Brevo"
+        "question": "How does Mailchimp billing compare with MailerLite and beehiiv?",
+        "answer": "Mailchimp marketing plans are priced by contacts stored. Our notes do not quote current Mailchimp prices. MailerLite is free for 250 subscribers and 2,500 emails/mo, with Comfort from $12/mo. beehiiv is free up to 2,500 subscribers, with Lite from $49/mo. Confirm each pricing page."
+      },
+      {
+        "question": "Is there a free Mailchimp alternative?",
+        "answer": "MailerLite’s free plan is capped at 250 subscribers. beehiiv’s free plan covers up to 2,500 subscribers with unlimited sends, without automations or paid subscriptions. Listmonk and Mautic are free software if you host them and pay for sending."
+      },
+      {
+        "question": "How do I switch from Mailchimp?",
+        "answer": "Export audiences with consent fields. Rebuild automations, templates, and signup forms. Authenticate the new domain and send to an engaged slice first. Point forms at the new tool, and keep Mailchimp readable until the list has moved."
+      },
+      {
+        "question": "When should I stay on Mailchimp?",
+        "answer": "Stay when automations, integrations, and the current bill already match the work. Move when contact-list billing or the suite is more than the list needs, or when the product is a newsletter rather than a general ESP."
       }
     ]
   },
-  {
+{
     "slug": "asana",
     "name": "Asana",
     "category": "Project Management",
@@ -2147,7 +2765,7 @@
       }
     ]
   },
-  {
+{
     "slug": "trello",
     "name": "Trello",
     "category": "Project Management",
@@ -2350,7 +2968,7 @@
       }
     ]
   },
-  {
+{
     "slug": "monday",
     "name": "monday.com",
     "category": "Project Management",
@@ -2475,7 +3093,7 @@
       }
     ]
   },
-  {
+{
     "slug": "clickup",
     "name": "ClickUp",
     "category": "Project Management",
@@ -2581,7 +3199,7 @@
       }
     ]
   },
-  {
+{
     "slug": "confluence",
     "name": "Confluence",
     "category": "Knowledge Base",
@@ -2706,7 +3324,7 @@
       }
     ]
   },
-  {
+{
     "slug": "dropbox",
     "name": "Dropbox",
     "category": "File Storage",
@@ -2963,7 +3581,7 @@
       }
     ]
   },
-  {
+{
     "slug": "zoom",
     "name": "Zoom",
     "category": "Video Conferencing",
@@ -3088,7 +3706,7 @@
       }
     ]
   },
-  {
+{
     "slug": "intercom",
     "name": "Intercom",
     "category": "Support",
@@ -3473,7 +4091,7 @@
       }
     ]
   },
-  {
+{
     "slug": "crisp",
     "name": "Crisp",
     "category": "Support",
@@ -3628,7 +4246,7 @@
       }
     ]
   },
-  {
+{
     "slug": "chatwoot",
     "name": "Chatwoot",
     "category": "Support",
@@ -3782,7 +4400,7 @@
       }
     ]
   },
-  {
+{
     "slug": "canva",
     "name": "Canva",
     "category": "Design",
@@ -3907,7 +4525,7 @@
       }
     ]
   },
-  {
+{
     "slug": "miro",
     "name": "Miro",
     "category": "Whiteboarding",
@@ -4032,7 +4650,7 @@
       }
     ]
   },
-  {
+{
     "slug": "shopify",
     "name": "Shopify",
     "category": "E-commerce",
@@ -4138,7 +4756,7 @@
       }
     ]
   },
-  {
+{
     "slug": "wordpress",
     "name": "WordPress",
     "category": "CMS",
@@ -4244,7 +4862,7 @@
       }
     ]
   },
-  {
+{
     "slug": "zapier",
     "name": "Zapier",
     "category": "Automation",
@@ -4386,7 +5004,7 @@
       }
     ]
   },
-  {
+{
     "slug": "heroku",
     "name": "Heroku",
     "category": "Hosting",
@@ -4548,7 +5166,7 @@
       }
     ]
   },
-  {
+{
     "slug": "vercel",
     "name": "Vercel",
     "category": "Hosting",
@@ -4688,7 +5306,7 @@
       }
     ]
   },
-  {
+{
     "slug": "chatgpt",
     "name": "ChatGPT",
     "category": "AI",
@@ -4794,7 +5412,7 @@
       }
     ]
   },
-  {
+{
     "slug": "calendly",
     "name": "Calendly",
     "category": "Scheduling",
@@ -4917,13 +5535,13 @@
     "name": "Typeform",
     "category": "Forms",
     "tagline": "Beautiful conversational forms and surveys",
-    "description": "Typeform made one-question-at-a-time forms mainstream. Teams switch for price, open source, or logic-heavy forms without Typeform\u2019s per-response feel.",
+    "description": "Typeform made one-question-at-a-time forms mainstream. Teams switch when monthly response limits and plan cost outrun a simple intake form, or when they want open-source surveys.",
     "website": "https://www.typeform.com",
     "featured": false,
-    "seoTitle": "Typeform Alternatives (2026): Tally, Fillout & Formbricks",
-    "seoDescription": "Looking for Typeform alternatives? Compare Tally, Fillout, Google Forms, Typebot & Formbricks \u2014 free tiers, logic forms, conversational OSS surveys.",
+    "seoTitle": "Typeform Alternatives (2026): Response Limits, Tally & Switching Guide",
+    "seoDescription": "Leaving Typeform? Compare monthly response-limit billing with Tally’s free unlimited submissions, Fillout, Google Forms, and open-source Typebot — plus a checklist for remapping embeds.",
     "h1": "Typeform alternatives (2026)",
-    "intro": "Looking for Typeform alternatives? Tally covers Notion-like forms with a generous free tier; Fillout adds calculations, scheduling, and payments; Google Forms stays free and familiar; Typebot and Formbricks cover open-source conversational and in-product surveys. Pick by job below, then use the comparison table for pricing and tradeoffs.",
+    "intro": "Teams leave Typeform when the bill is tied to monthly responses, when a simple intake form does not need the conversational suite, or when they want software they can host. Tally is the generous free-tier pick on this page. Fillout covers logic, scheduling, and payments. Google Forms stays free inside Workspace. Typebot and Formbricks are the open-source options.",
     "ossSection": {
       "heading": "Open-source Typeform alternatives",
       "intro": "Typebot is the conversational open-source builder; Formbricks fits in-product and website experience surveys you can self-host.",
@@ -4947,7 +5565,7 @@
         ],
         "cons": [
           "Fewer animated, one-question-at-a-time styles than Typeform",
-          "Branding removal, custom domains and team workspaces need Pro (\u20ac20/mo)"
+          "Branding removal, custom domains and team workspaces need Pro (€20/mo)"
         ],
         "bestFor": "Startups replacing Typeform on a budget.",
         "pricingNotes": "Strong free tier; Pro for remove branding / advanced features."
@@ -4966,7 +5584,7 @@
         "cons": [
           "Feature density = learning",
           "Paid for higher volumes",
-          "Less \u201cartsy\u201d brand than Typeform"
+          "Less “artsy” brand than Typeform"
         ],
         "bestFor": "Ops teams needing forms that do more than collect email.",
         "pricingNotes": "Freemium; paid for higher responses and features."
@@ -4974,7 +5592,7 @@
       {
         "slug": "google-forms",
         "name": "Google Forms",
-        "oneLiner": "Free forms inside Google Workspace \u2014 simple and everywhere.",
+        "oneLiner": "Free forms inside Google Workspace — simple and everywhere.",
         "pricing": "free",
         "website": "https://forms.google.com",
         "pros": [
@@ -5032,27 +5650,180 @@
     "quickPicks": [
       {
         "useCase": "Generous free / Notion-like forms",
-        "pick": "Tally"
+        "pick": "Tally",
+        "slugs": [
+          "tally"
+        ]
       },
       {
         "useCase": "Logic, payments, workflows",
-        "pick": "Fillout"
+        "pick": "Fillout",
+        "slugs": [
+          "fillout"
+        ]
       },
       {
         "useCase": "Free Workspace forms",
-        "pick": "Google Forms"
+        "pick": "Google Forms",
+        "slugs": [
+          "google-forms"
+        ]
       },
       {
         "useCase": "Conversational OSS forms",
-        "pick": "Typebot"
+        "pick": "Typebot",
+        "slugs": [
+          "typebot"
+        ]
       },
       {
         "useCase": "In-product OSS surveys",
-        "pick": "Formbricks"
+        "pick": "Formbricks",
+        "slugs": [
+          "formbricks"
+        ]
+      }
+    ],
+    "verdict": "Stay on Typeform when completion depends on the one-question-at-a-time respondent experience. Move to Tally when you want fast forms on a budget and a generous free plan. Fillout fits ops forms with calculations and payments. Typebot or Formbricks fit when you want open-source conversational or in-product surveys.",
+    "compareGuide": {
+      "heading": "Which Typeform alternative fits",
+      "intro": "Same shortlist, different jobs. Our Typeform notes do not quote current Typeform plan prices. Confirm response limits on typeform.com before you compare invoices.",
+      "rows": [
+        {
+          "title": "Tally",
+          "slugs": [
+            "tally"
+          ],
+          "when": "You want a Notion-like builder and a generous free plan. Tally’s public pricing page lists unlimited forms and submissions on the free tier, within fair use. Branding removal, custom domains, and team workspaces need Pro. Catalog notes list Pro at €20/mo.",
+          "skip": "Completion depends on Typeform’s animated one-question-at-a-time styles. Tally has fewer of those."
+        },
+        {
+          "title": "Fillout",
+          "slugs": [
+            "fillout"
+          ],
+          "when": "Ops teams need calculations, scheduling, payments, and deeper logic. Fillout is freemium; paid plans cover higher volumes and features. This page does not list Fillout’s dollar prices.",
+          "skip": "You want Typeform’s artsy brand, or a lighter builder. Feature density is the learning curve."
+        },
+        {
+          "title": "Google Forms",
+          "slugs": [
+            "google-forms"
+          ],
+          "when": "Internal surveys and quick data capture inside Google Workspace. Free with a Google account.",
+          "skip": "You need a productized, branded respondent experience."
+        },
+        {
+          "title": "Typebot",
+          "slugs": [
+            "typebot"
+          ],
+          "when": "You want conversational, chat-style flows you can self-host, or Typebot Cloud if you do not want the server.",
+          "skip": "You want Typeform’s brand polish and a hosted vendor to own uptime."
+        },
+        {
+          "title": "Formbricks",
+          "slugs": [
+            "formbricks"
+          ],
+          "when": "Product teams need in-app and website experience surveys they can self-host.",
+          "skip": "The job is a classic marketing form, not in-product CX."
+        }
+      ]
+    },
+    "pricingCompare": {
+      "heading": "Typeform vs alternatives: billing model and switching cost",
+      "intro": "Typeform plans are tied to monthly response limits across the account. Our notes do not quote current Typeform plan prices. Confirm every plan on the vendor site.",
+      "rows": [
+        {
+          "name": "Typeform",
+          "billing": "Paid conversational forms, with monthly response limits that apply across all forms on the account. A small free tier exists for trying the product. Our notes do not quote current Typeform plan prices.",
+          "migration": "You already run the forms. Leaving means rebuilding questions and logic, then remapping embeds.",
+          "dealbreaker": "Response caps and plan cost. More product than a simple intake form needs."
+        },
+        {
+          "name": "Tally",
+          "slug": "tally",
+          "billing": "Freemium. Generous free tier with unlimited forms and submissions within fair use. Pro covers branding removal, custom domains, and team workspaces. Catalog notes list Pro at €20/mo.",
+          "migration": "Rebuild the form. Hidden fields, webhooks, and embeds need to be reconnected.",
+          "dealbreaker": "Fewer animated one-question-at-a-time styles than Typeform."
+        },
+        {
+          "name": "Fillout",
+          "slug": "fillout",
+          "billing": "Freemium. Paid plans cover higher response volumes and features. This page does not list Fillout’s dollar prices.",
+          "migration": "Rebuild logic, calculations, and payment or scheduling steps.",
+          "dealbreaker": "Feature density. Less artsy brand than Typeform."
+        },
+        {
+          "name": "Google Forms",
+          "slug": "google-forms",
+          "billing": "Free with a Google account.",
+          "migration": "Fast to rebuild simple surveys. Design and branding stay basic.",
+          "dealbreaker": "Limited branding. Not a productized form UX."
+        },
+        {
+          "name": "Typebot",
+          "slug": "typebot",
+          "billing": "Open-source software, free to self-host. Typebot Cloud is paid. This page does not list Cloud prices.",
+          "migration": "Self-host or take the cloud, then rebuild conversational flows and embeds.",
+          "dealbreaker": "Smaller brand than Typeform. You may run the server."
+        },
+        {
+          "name": "Formbricks",
+          "slug": "formbricks",
+          "billing": "Open-source software, free to self-host. Formbricks Cloud is paid. This page does not list Cloud prices.",
+          "migration": "Product embed and targeting take setup. Historical Typeform responses export as a spreadsheet.",
+          "dealbreaker": "More CX than classic forms. Younger ecosystem."
+        }
+      ]
+    },
+    "switchGuide": {
+      "heading": "Before you switch from Typeform",
+      "intro": "These notes do not list a Typeform exit fee. The cost is the next plan’s response or feature limits, plus the time to rebuild forms and swap every live embed.",
+      "steps": [
+        {
+          "title": "List live forms, logic, and where responses go",
+          "body": "Write down published Typeforms, hidden fields, logic jumps, webhooks, and the Sheets, CRM, or Slack destinations. Export historical responses as a spreadsheet. Partial responses and file uploads need a separate check."
+        },
+        {
+          "title": "Rebuild questions instead of assuming an import",
+          "body": "Plan to rebuild questions, logic, calculations, and thank-you pages. Typeform’s conversational layout does not arrive as a Tally or Fillout form. Keep a copy of each live form until the replacement has collected real responses."
+        },
+        {
+          "title": "Remap embeds, pop-ups, and ads",
+          "body": "Every website embed, in-app modal, and ad landing page still points at Typeform until you swap the snippet or URL. Hidden fields used for UTM or user IDs need the same names on the new form."
+        },
+        {
+          "title": "Run both forms on a slice of traffic",
+          "body": "Publish the new form beside Typeform for one live campaign. Compare completion, then cut the old embed. Keep Typeform readable until the responses you still need are exported."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "What is a good Typeform alternative?",
+        "answer": "Tally, when you want a generous free tier and a fast Notion-like builder. Fillout, when forms need calculations, scheduling, or payments. Google Forms, for internal surveys. Typebot or Formbricks, when you want open-source conversational or in-product surveys."
+      },
+      {
+        "question": "Is Tally free compared with Typeform?",
+        "answer": "Tally’s public pricing page lists unlimited forms and submissions on the free plan, within fair use. Branding removal, custom domains, and team workspaces need Pro. Our Typeform notes do not quote current Typeform prices. Confirm both sites."
+      },
+      {
+        "question": "Is there an open-source Typeform alternative?",
+        "answer": "Typebot is the conversational open-source builder. Formbricks fits in-product and website surveys you can self-host. Both have paid cloud plans if you do not want to run the server."
+      },
+      {
+        "question": "How do I switch from Typeform?",
+        "answer": "Export responses. Rebuild questions, logic, and thank-you pages. Reconnect hidden fields and webhooks. Swap every embed and ad URL, and keep Typeform available until the responses you still need are exported."
+      },
+      {
+        "question": "When should I stay on Typeform?",
+        "answer": "Stay when the conversational UX is why people finish the form, and the bill matches that work. Move when response limits or plan cost outrun a simple intake form, or when you want software you can host."
       }
     ]
   },
-  {
+{
     "slug": "quickbooks",
     "name": "QuickBooks",
     "category": "Accounting",
@@ -5176,7 +5947,7 @@
         "pros": [
           "Calling/email built-in",
           "Fast for SDR workflows",
-          "Less \u201cmarketing suite\u201d bloat",
+          "Less “marketing suite” bloat",
           "Built-in calling, SMS and email on all plans, plus Chloe AI sales agent"
         ],
         "cons": [
@@ -5237,7 +6008,7 @@
           "Extensible entities"
         ],
         "cons": [
-          "UI less \u201cstartup trendy\u201d",
+          "UI less “startup trendy”",
           "Admin learning curve",
           "Fewer SaaS integrations OOTB"
         ],
@@ -5260,7 +6031,7 @@
           "Workspace can get complex as you add tools",
           "Free tier has seat and feature limits"
         ],
-        "bestFor": "Comparison listing only \u2014 not a recommended switch. Outbound on this page points to Close.",
+        "bestFor": "Comparison listing only — not a recommended switch. Outbound on this page points to Close.",
         "pricingNotes": "Free CRM; paid Hubs for automation/sequences at scale."
       },
       {
@@ -5279,14 +6050,14 @@
           "Ecosystem locked to Zoho",
           "Support reviews are mixed"
         ],
-        "bestFor": "Comparison listing only \u2014 not a recommended switch. Outbound on this page points to Close.",
-        "pricingNotes": "Free forever for up to 3 users (limits apply). Paid Standard/Professional/Enterprise billed per user/month \u2014 verify current prices on Zoho."
+        "bestFor": "Comparison listing only — not a recommended switch. Outbound on this page points to Close.",
+        "pricingNotes": "Free forever for up to 3 users (limits apply). Paid Standard/Professional/Enterprise billed per user/month — verify current prices on Zoho."
       }
     ],
-    "seoTitle": "Best Pipedrive Alternatives (2026): Close, Attio & Twenty",
-    "seoDescription": "Looking for the best Pipedrive alternatives \u2014 or an open-source Pipedrive alternative? Compare Close, Attio, Twenty, and EspoCRM. Outbound calling and self-host CRMs, with fair tradeoffs.",
-    "h1": "Best Pipedrive alternatives (2026)",
-    "intro": "The best Pipedrive alternatives split by job. Close is the outbound CRM: calling, SMS, and email on every plan, and no free tier. Attio is the flexible modern data model. Twenty and EspoCRM are the open-source CRMs you can self-host. The notes under \u201cWhich Pipedrive alternative fits\u201d say when each one is a poor fit, not only when it works.",
+    "seoTitle": "Pipedrive Alternatives (2026): Seat Pricing, Close & Switching Guide",
+    "seoDescription": "Leaving Pipedrive? Compare per-seat CRM billing with Close for calling, Attio for a flexible data model, and Twenty or EspoCRM to self-host — plus a pipeline migration checklist.",
+    "h1": "Pipedrive alternatives (2026)",
+    "intro": "Teams leave Pipedrive when per-seat cost climbs, when reps sell by phone and the pipeline board is not enough, or when they want a CRM they can host. Close is the outbound desk on this page: calling, SMS, and email on every plan, with no free tier. Attio is the flexible modern model. Twenty and EspoCRM are the open-source options.",
     "ossSection": {
       "heading": "Open-source Pipedrive alternatives",
       "intro": "Twenty and EspoCRM are the open-source Pipedrive alternatives on this page. Twenty aims at a modern CRM you can self-host, with paid Twenty Cloud when you do not want the server. EspoCRM is the more mature open-source CRM, with extensible entities and paid official hosting. Neither is a Pipedrive clone. Match the sales motion before you move deals.",
@@ -5298,58 +6069,76 @@
     "quickPicks": [
       {
         "useCase": "Outbound calling / SMS",
-        "pick": "Close"
+        "pick": "Close",
+        "slugs": [
+          "close"
+        ]
       },
       {
         "useCase": "Flexible modern data model",
-        "pick": "Attio"
+        "pick": "Attio",
+        "slugs": [
+          "attio"
+        ]
       },
       {
         "useCase": "Open source / self-host",
-        "pick": "Twenty or EspoCRM"
+        "pick": "Twenty or EspoCRM",
+        "slugs": [
+          "twenty-crm",
+          "espocrm"
+        ]
       }
     ],
     "compareGuide": {
       "heading": "Which Pipedrive alternative fits",
-      "intro": "Same shortlist, different jobs. Prices here are the notes already on each card, not a live quote \u2014 confirm them on the vendor\u2019s site before you switch.",
+      "intro": "Same shortlist, different jobs. Prices here are the notes already on each card, not a live quote — confirm them on the vendor’s site before you switch.",
       "rows": [
         {
           "title": "Close",
-          "slugs": ["close"],
-          "when": "The team sells by phone, SMS, and email, and those should live in the CRM rather than beside a pipeline board. Close is paid: from $9 per user per month (Solo, annual) to $139 (Scale). There is no free plan. Workflows and the power dialer start on Growth at $99 per user per month, billed annually. Calls and SMS are billed at cost, about $0.02 per minute. The card lists a 14-day trial with no card, and a 30-day money-back. Confirm on Close\u2019s pricing page.",
+          "slugs": [
+            "close"
+          ],
+          "when": "The team sells by phone, SMS, and email, and those should live in the CRM rather than beside a pipeline board. Close is paid: from $9 per user per month (Solo, annual) to $139 (Scale). There is no free plan. Workflows and the power dialer start on Growth at $99 per user per month, billed annually. Calls and SMS are billed at cost, about $0.02 per minute. The card lists a 14-day trial with no card, and a 30-day money-back. Confirm on Close’s pricing page.",
           "skip": "You only need a visual pipeline and you will not use calling. Close is overkill for that job. The native integration list is about 100, and every seat is paid. The open-source options on this page are Twenty and EspoCRM."
         },
         {
           "title": "Attio",
-          "slugs": ["attio"],
-          "when": "You outgrew a spreadsheet, you want a modern layout, and the data model has to flex: objects and relations, not a fixed pipeline. Attio is freemium. Paid plans cover advanced features and seats. This card does not list Attio\u2019s prices. The card aims it at startups.",
+          "slugs": [
+            "attio"
+          ],
+          "when": "You outgrew a spreadsheet, you want a modern layout, and the data model has to flex: objects and relations, not a fixed pipeline. Attio is freemium. Paid plans cover advanced features and seats. This card does not list Attio’s prices. The card aims it at startups.",
           "skip": "You need a long list of legacy integrations, or a CRM you can self-host. Attio is younger than Pipedrive, and the bill changes as you scale. A team whose whole motion is power-dialing is closer to Close."
         },
         {
           "title": "Twenty",
-          "slugs": ["twenty-crm"],
+          "slugs": [
+            "twenty-crm"
+          ],
           "when": "You want an open-source CRM with a modern, Notion-like feel. The software is free to self-host. Twenty Cloud is the paid option when you do not want to run it. This card does not list Cloud prices.",
-          "skip": "You need Pipedrive\u2019s mature integrations and a finished sales-engagement suite. Twenty is still maturing, and battle-tested integrations are fewer. Self-hosting means you run it. A calling-first desk is Close."
+          "skip": "You need Pipedrive’s mature integrations and a finished sales-engagement suite. Twenty is still maturing, and battle-tested integrations are fewer. Self-hosting means you run it. A calling-first desk is Close."
         },
         {
           "title": "EspoCRM",
-          "slugs": ["espocrm"],
+          "slugs": [
+            "espocrm"
+          ],
           "when": "You want a mature open-source CRM you can self-host, with extensible entities for sales and support. The software is free. Official cloud hosting is paid. This card does not list that hosting price.",
-          "skip": "You want a startup-trendy interface or a large catalog of SaaS integrations on day one. EspoCRM\u2019s admin surface is a learning curve, and the UI is less trendy. With nobody to run a server, and with the visual pipeline as the only requirement, Pipedrive still fits."
+          "skip": "You want a startup-trendy interface or a large catalog of SaaS integrations on day one. EspoCRM’s admin surface is a learning curve, and the UI is less trendy. With nobody to run a server, and with the visual pipeline as the only requirement, Pipedrive still fits."
         }
       ]
     },
     "switchGuide": {
-      "heading": "Switching off Pipedrive",
-      "intro": "These notes do not list a Pipedrive exit fee. The cost is the next CRM\u2019s seats, calling minutes, or the server you run, plus the time to export deals and rebuild the automations and history a spreadsheet will not carry. Keep Pipedrive as the source for open deals until the new pipeline matches.",
+      "heading": "Before you switch from Pipedrive",
+      "intro": "These notes do not list a Pipedrive exit fee. The cost is the next CRM’s seats, calling minutes, or the server you run, plus the time to export deals and rebuild the automations and history a spreadsheet will not carry. Keep Pipedrive as the source for open deals until the new pipeline matches.",
       "steps": [
         {
           "title": "Map the bill before you export",
-          "body": "Write down the Pipedrive seats and add-ons you actually use. This page does not quote Pipedrive\u2019s prices. Then map the replacement from the cards. Close runs from $9 to $139 per user per month on annual billing, with no free plan. Workflows and the power dialer start on Growth at $99 per user per month, billed annually. Calls and SMS are about $0.02 per minute. Attio is freemium, with no dollar figure on this page. Twenty and EspoCRM are free software when you self-host; their clouds are paid. A calling-heavy month on Close can cost more than the seat."
+          "body": "Write down the Pipedrive seats and add-ons you actually use. This page does not quote Pipedrive’s prices. Then map the replacement from the cards. Close runs from $9 to $139 per user per month on annual billing, with no free plan. Workflows and the power dialer start on Growth at $99 per user per month, billed annually. Calls and SMS are about $0.02 per minute. Attio is freemium, with no dollar figure on this page. Twenty and EspoCRM are free software when you self-host; their clouds are paid. A calling-heavy month on Close can cost more than the seat."
         },
         {
           "title": "Export the pipeline and list what will not transfer",
-          "body": "Export deals, people, and organizations. Plan to rebuild automations, pipeline rules, and products. Treat activity timelines, email threads, and call recordings as staying in Pipedrive unless the destination\u2019s current import docs say they come across as working records. Write the custom-field map before the import, including which columns you will drop."
+          "body": "Export deals, people, and organizations. Plan to rebuild automations, pipeline rules, and products. Treat activity timelines, email threads, and call recordings as staying in Pipedrive unless the destination’s current import docs say they come across as working records. Write the custom-field map before the import, including which columns you will drop."
         },
         {
           "title": "Run Pipedrive and the new CRM together",
@@ -5380,7 +6169,7 @@
       },
       {
         "question": "What is an open-source Pipedrive alternative?",
-        "answer": "Twenty and EspoCRM. Twenty is the modern open-source CRM on this page: free to self-host, with paid Twenty Cloud when you want it hosted, and still maturing. EspoCRM is the more established open-source CRM, also free to self-host, with paid official hosting and a less trendy UI. Neither copies Pipedrive\u2019s pipeline product. Self-hosting means you run backups and upgrades. Hosted Pipedrive can still be the better choice when you want that done for you."
+        "answer": "Twenty and EspoCRM. Twenty is the modern open-source CRM on this page: free to self-host, with paid Twenty Cloud when you want it hosted, and still maturing. EspoCRM is the more established open-source CRM, also free to self-host, with paid official hosting and a less trendy UI. Neither copies Pipedrive’s pipeline product. Self-hosting means you run backups and upgrades. Hosted Pipedrive can still be the better choice when you want that done for you."
       },
       {
         "question": "How much does it cost to leave Pipedrive?",
@@ -5388,15 +6177,56 @@
       },
       {
         "question": "How do I switch from Pipedrive?",
-        "answer": "Export deals, people, and organizations. Recreate pipelines, custom fields, and the automations you still use. Do not expect email history or call recordings to arrive as working records unless the new CRM\u2019s import docs say they do. Import a slice of open deals first and keep Pipedrive editable until reps can work a week in the new CRM. On Close, check Solo at $9 against Growth at $99 for the dialer, and the per-minute calling rate, before you turn the phone on. Point new leads at the new CRM after that week, and leave Pipedrive readable until the open pipeline has moved."
+        "answer": "Export deals, people, and organizations. Recreate pipelines, custom fields, and the automations you still use. Do not expect email history or call recordings to arrive as working records unless the new CRM’s import docs say they do. Import a slice of open deals first and keep Pipedrive editable until reps can work a week in the new CRM. On Close, check Solo at $9 against Growth at $99 for the dialer, and the per-minute calling rate, before you turn the phone on. Point new leads at the new CRM after that week, and leave Pipedrive readable until the open pipeline has moved."
       },
       {
         "question": "When should I stay on Pipedrive?",
         "answer": "Stay when the visual pipeline is what reps actually use, the integrations already match how you sell, and the per-seat bill is cheaper than a dialer you will not use. Move when the work is calls and email (Close), or when the database should live on hardware you control (Twenty or EspoCRM)."
       }
-    ]
+    ],
+    "verdict": "Stay on Pipedrive when reps live in deal stages and you will not use a built-in dialer. Move to Close when calling and SMS should live in the CRM. Attio fits a flexible data model. Twenty or EspoCRM fit when the database should sit on hardware you control.",
+    "pricingCompare": {
+      "heading": "Pipedrive vs alternatives: billing model and switching cost",
+      "intro": "Pipedrive is paid per seat. Our notes do not quote Pipedrive’s current seat prices. Close figures below are the catalog notes already on the Close card. Confirm every plan on the vendor site.",
+      "rows": [
+        {
+          "name": "Pipedrive",
+          "billing": "Paid per seat, with optional add-ons. Trial available. No heavy free-forever tier. Our notes do not quote current Pipedrive seat prices.",
+          "migration": "You already run the pipeline. Leaving means exporting deals, people, and organizations, then rebuilding automations.",
+          "dealbreaker": "Per-seat cost adds up. Calling is not the core of the product. Reporting is mid-tier."
+        },
+        {
+          "name": "Close",
+          "slug": "close",
+          "billing": "Paid per user. Catalog notes: from $9/user/mo (Solo, annual) to $139 (Scale). No free plan. Workflows and the power dialer start on Growth at $99/user/mo annual. Calls and SMS billed at cost, about $0.02/min.",
+          "migration": "Import a slice of open deals first. Turn calling on only after a week of volume shows the minute cost.",
+          "dealbreaker": "Overkill if you only need a pipeline board. Every seat is paid. About 100 native integrations."
+        },
+        {
+          "name": "Attio",
+          "slug": "attio",
+          "billing": "Freemium. Paid plans cover advanced features and seats. This page does not list Attio’s dollar prices.",
+          "migration": "Rebuild objects and relations. Do not expect Pipedrive automations to arrive as working Attio workflows.",
+          "dealbreaker": "Younger than Pipedrive. Fewer legacy integrations. Pricing changes as you scale."
+        },
+        {
+          "name": "Twenty",
+          "slug": "twenty-crm",
+          "billing": "Open-source software, free to self-host. Twenty Cloud is the paid hosted option. This page does not list Cloud prices.",
+          "migration": "You run the server if you self-host, or take the cloud and skip ops.",
+          "dealbreaker": "Still maturing. Fewer battle-tested integrations than Pipedrive."
+        },
+        {
+          "name": "EspoCRM",
+          "slug": "espocrm",
+          "billing": "Open-source software, free to self-host. Official cloud hosting is paid. This page does not list that hosting price.",
+          "migration": "Admin setup is a learning curve. Plan time to model entities before the import.",
+          "dealbreaker": "UI is less trendy. Fewer SaaS integrations out of the box."
+        }
+      ]
+    }
   },
-  {
+{
     "slug": "substack",
     "name": "Substack",
     "category": "Email Marketing",
@@ -5528,7 +6358,7 @@
       }
     ]
   },
-  {
+{
     "slug": "google-forms",
     "name": "Google Forms",
     "category": "Forms",
@@ -5667,7 +6497,7 @@
       }
     ]
   },
-  {
+{
     "slug": "render",
     "name": "Render",
     "category": "Hosting",
@@ -5806,7 +6636,7 @@
       }
     ]
   },
-  {
+{
     "slug": "activecampaign",
     "name": "ActiveCampaign",
     "category": "Email Marketing",
@@ -5939,7 +6769,7 @@
     "name": "Coda",
     "category": "Productivity",
     "tagline": "Doc-database hybrid (now Superhuman Docs) for team wikis and apps",
-    "description": "Coda (rebranding toward Superhuman Docs) blends docs with tables and automations. Teams looking for Coda alternatives \u2014 especially Coda alternatives for small teams \u2014 often want Airtable-like bases, Notion docs, or open-source grids without Doc Maker pricing.",
+    "description": "Coda (now Superhuman Docs) blends docs with tables and automations. Small teams look elsewhere when Doc Maker pricing or the canvas is more than a grid-shaped job needs.",
     "website": "https://coda.io",
     "featured": false,
     "alternatives": [
@@ -5955,7 +6785,7 @@
           "AI fields/chat available; Pro from about $13/seat/mo yearly"
         ],
         "cons": [
-          "Newer than Notion or Airtable \u2014 templates still growing",
+          "Newer than Notion or Airtable — templates still growing",
           "Cloud Free has row/storage limits (e.g. ~1,000 rows/space)",
           "Less 'doc canvas' than classic Coda pages"
         ],
@@ -5979,7 +6809,7 @@
           "Fewer 'Pack-like' live syncs than Coda's strongest packs"
         ],
         "bestFor": "Teams who want Coda-style docs without learning a new doc-maker model.",
-        "pricingNotes": "Free / Plus / Business seat plans \u2014 confirm current Notion pricing for your team size."
+        "pricingNotes": "Free / Plus / Business seat plans — confirm current Notion pricing for your team size."
       },
       {
         "slug": "airtable-coda",
@@ -5998,7 +6828,7 @@
           "Can get expensive as collaborators grow"
         ],
         "bestFor": "Teams that outgrew Coda tables and want a dedicated database UX.",
-        "pricingNotes": "Freemium; Team/Business priced per collaborator \u2014 check current Airtable plans."
+        "pricingNotes": "Freemium; Team/Business priced per collaborator — check current Airtable plans."
       },
       {
         "slug": "nocodb-coda",
@@ -6008,7 +6838,7 @@
         "website": "https://nocodb.com",
         "pros": [
           "Airtable-like UI on Postgres/MySQL you own",
-          "OSS self-host \u2014 no per-row SaaS tax",
+          "OSS self-host — no per-row SaaS tax",
           "Cloud option if you skip ops"
         ],
         "cons": [
@@ -6031,7 +6861,7 @@
           "Good for handbooks and narrative docs"
         ],
         "cons": [
-          "Not an Airtable-strength database \u2014 weaker relational tables than Coda/Teable",
+          "Not an Airtable-strength database — weaker relational tables than Coda/Teable",
           "Team plan is a bigger jump than solo Plus",
           "Smaller automation ecosystem than Coda Packs"
         ],
@@ -6039,10 +6869,10 @@
         "pricingNotes": "Free/Starter with limits; Plus about $8/mo yearly ($10 monthly); Team plans for multi-seat."
       }
     ],
-    "seoTitle": "Coda Alternatives for Small Teams (2026)",
-    "seoDescription": "Looking for Coda alternatives for small teams? Compare Teable, Notion, Airtable, NocoDB & Craft \u2014 Airtable-like docs, OSS grids, fair pricing notes.",
-    "h1": "Coda alternatives for small teams (2026)",
-    "intro": "Shopping for Coda alternatives \u2014 especially Coda alternatives for small teams who want Airtable-like structure without Doc Maker pricing? Pick by job below.",
+    "seoTitle": "Coda Alternatives (2026): Doc Maker Pricing, Teable & Switching Guide",
+    "seoDescription": "Leaving Coda? Compare Doc Maker billing with Teable’s Airtable-like grids, Notion docs, Airtable, and NocoDB — plus a checklist for exporting tables and rebuilding Packs.",
+    "h1": "Coda alternatives (2026)",
+    "intro": "Teams leave Coda when Doc Maker seats are the wrong meter for a small team, when the work is really tables rather than a doc canvas, or when they want a grid they can host. Teable is the Airtable-like Postgres pick on this page. Notion is the docs-plus-databases workspace most teams already know. Airtable is the dedicated spreadsheet-database. NocoDB is the self-host grid on SQL you already run. Craft is the writing-first doc tool.",
     "ossSection": {
       "heading": "Open-source Coda / Airtable-like alternatives",
       "intro": "Teable and NocoDB give you spreadsheet-database grids you can self-host. Notion remains the closest mainstream doc+database workspace if you prefer SaaS.",
@@ -6054,23 +6884,176 @@
     "quickPicks": [
       {
         "useCase": "Airtable-like + OSS / Postgres",
-        "pick": "Teable"
+        "pick": "Teable",
+        "slugs": [
+          "teable"
+        ]
       },
       {
         "useCase": "Docs + databases everyone knows",
-        "pick": "Notion"
+        "pick": "Notion",
+        "slugs": [
+          "notion-coda"
+        ]
       },
       {
         "useCase": "Dedicated spreadsheet-DB",
-        "pick": "Airtable"
+        "pick": "Airtable",
+        "slugs": [
+          "airtable-coda"
+        ]
       },
       {
         "useCase": "Self-host on your SQL DB",
-        "pick": "NocoDB"
+        "pick": "NocoDB",
+        "slugs": [
+          "nocodb-coda"
+        ]
       },
       {
         "useCase": "Writing-first polished docs",
-        "pick": "Craft"
+        "pick": "Craft",
+        "slugs": [
+          "craft-coda"
+        ]
+      }
+    ],
+    "verdict": "Stay on Coda when pages, Packs, and automations in one canvas are the work. Move to Teable when you mostly need structured data with an Airtable feel and an open-source option. Notion fits teams that want docs and databases in a familiar workspace. NocoDB fits when the grid should sit on SQL you already run.",
+    "compareGuide": {
+      "heading": "Which Coda alternative fits",
+      "intro": "Same shortlist, different jobs. Coda became Superhuman Docs; confirm the current product name and plans on the vendor site. Our notes do not quote current Coda plan prices.",
+      "rows": [
+        {
+          "title": "Teable",
+          "slugs": [
+            "teable"
+          ],
+          "when": "The job is structured data with an Airtable feel. Catalog notes: Cloud Free $0 with row and storage limits; Pro about $13/seat/mo yearly; Business about $20/seat/mo yearly; self-host OSS available.",
+          "skip": "The team lives in Coda’s doc canvas. Teable has less of a doc surface than classic Coda pages. Cloud Free row limits need a check before you migrate."
+        },
+        {
+          "title": "Notion",
+          "slugs": [
+            "notion-coda"
+          ],
+          "when": "You want docs, wikis, and databases in a workspace most teams already know. Notion is freemium, with seat plans. This page does not list Notion’s seat prices.",
+          "skip": "You need a full relational database or Coda’s strongest Pack-like live syncs."
+        },
+        {
+          "title": "Airtable",
+          "slugs": [
+            "airtable-coda"
+          ],
+          "when": "You outgrew Coda tables and want a dedicated grid, views, interfaces, and automations. Airtable is freemium, priced per collaborator on paid plans.",
+          "skip": "You need Coda’s long-form docs. Airtable can get expensive as collaborators grow."
+        },
+        {
+          "title": "NocoDB",
+          "slugs": [
+            "nocodb-coda"
+          ],
+          "when": "A technical team wants an Airtable-like UI on Postgres or MySQL they own. Self-host is free software; NocoDB Cloud has a limited free tier.",
+          "skip": "You need Coda’s polished doc pages, or nobody will manage the SQL database."
+        },
+        {
+          "title": "Craft",
+          "slugs": [
+            "craft-coda"
+          ],
+          "when": "The team loved Coda’s docs more than its databases. Craft is writing-first, with a free or Starter tier for light use.",
+          "skip": "You need relational tables and automations. Craft is weaker as a database."
+        }
+      ]
+    },
+    "pricingCompare": {
+      "heading": "Coda vs alternatives: billing model and switching cost",
+      "intro": "Coda bills paid workspaces per Doc Maker. Editors and viewers are free. Our notes do not quote current Coda plan prices. Teable figures below are the catalog notes already on the Teable card. Confirm every plan on the vendor site.",
+      "rows": [
+        {
+          "name": "Coda",
+          "billing": "Paid workspaces bill Doc Makers — people who can create docs and pages. Editors and viewers are free. Our notes mention Doc Maker pricing and do not quote current Coda plan prices. Confirm the Superhuman Docs rebrand on the vendor site.",
+          "migration": "You already run the canvas. Leaving means exporting tables and docs, then rebuilding formulas, buttons, and Packs.",
+          "dealbreaker": "Doc Maker pricing is a common reason small teams look elsewhere. Heavier than a dedicated grid when you mostly need tables."
+        },
+        {
+          "name": "Teable",
+          "slug": "teable",
+          "billing": "Cloud Free $0 with limited rows and storage. Catalog notes: Pro about $13/seat/mo yearly, Business about $20/seat/mo yearly. Self-host OSS available. Paid cloud seats apply to editor-level roles.",
+          "migration": "Import tables. Page layout does not arrive as a Teable view. Confirm Cloud Free row limits first.",
+          "dealbreaker": "Less doc canvas than classic Coda pages. Newer templates. Cloud Free has row and storage limits."
+        },
+        {
+          "name": "Notion",
+          "slug": "notion-coda",
+          "billing": "Freemium seat plans: Free, Plus, and Business. Confirm current Notion pricing for your team size. This page does not list Notion’s seat prices.",
+          "migration": "Rebuild pages and databases. Coda Packs and formulas do not import as Notion objects.",
+          "dealbreaker": "Databases are not a full relational DB. Performance can dip on very large bases."
+        },
+        {
+          "name": "Airtable",
+          "slug": "airtable-coda",
+          "billing": "Freemium. Team and Business plans priced per collaborator. Check current Airtable plans. This page does not list Airtable’s dollar prices.",
+          "migration": "Import tables, then rebuild interfaces, automations, and forms.",
+          "dealbreaker": "Less freeform long-form docs than Coda. Seat and record limits push teams to paid plans."
+        },
+        {
+          "name": "NocoDB",
+          "slug": "nocodb-coda",
+          "billing": "Open-source software free to self-host. NocoDB Cloud Free is limited; catalog notes list Plus from about $12/editor/mo annual.",
+          "migration": "You manage the SQL database if you self-host. Docs still need another home.",
+          "dealbreaker": "Fewer polished doc features than Coda. Cloud free tier caps records and editors."
+        },
+        {
+          "name": "Craft",
+          "slug": "craft-coda",
+          "billing": "Freemium. Catalog notes: Free/Starter with limits; Plus about $8/mo yearly; Team plans for multi-seat.",
+          "migration": "Move narrative docs. Relational tables need another tool.",
+          "dealbreaker": "Not an Airtable-strength database. Smaller automation ecosystem than Coda Packs."
+        }
+      ]
+    },
+    "switchGuide": {
+      "heading": "Before you switch from Coda",
+      "intro": "These notes do not list a Coda exit fee. The cost is the next seat or Doc Maker plan, plus the time to export tables and rebuild what Packs and buttons were doing. Coda became Superhuman Docs — confirm export options on the current product.",
+      "steps": [
+        {
+          "title": "Separate docs from tables",
+          "body": "List Coda pages that are really documents, and tables that are really databases. Teable, Airtable, and NocoDB cover the tables. Notion or Craft may need to take the narrative docs if the canvas is why you stayed."
+        },
+        {
+          "title": "Export tables and download what a CSV will not carry",
+          "body": "Export each table. Plan to rebuild formulas, buttons, automations, and Packs. Page layout does not arrive as a view in the next tool. Download attachments and check that linked tables still make sense after import."
+        },
+        {
+          "title": "Confirm the next plan’s row, seat, and Doc Maker math",
+          "body": "Coda bills Doc Makers, not every editor. Teable Cloud Free has row and storage limits. Airtable and Notion bill collaborators or seats. NocoDB self-host is free software plus the database you run. Confirm current plans before you cancel Coda."
+        },
+        {
+          "title": "Run both until the new tool is the daily workspace",
+          "body": "Import one table set or one doc set. Keep Coda editable until the team can do a real week in the replacement. Then cut over forms, embeds, and bookmarks, and keep Coda readable until the export has what you still need."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "What is a good Coda alternative?",
+        "answer": "Teable, when the job is structured data with an Airtable feel and an open-source option. Notion, when you want docs and databases in a familiar workspace. Airtable, for a dedicated spreadsheet-database. NocoDB, when the grid should sit on SQL you already run. Craft, when the team loved Coda’s docs more than its tables."
+      },
+      {
+        "question": "How does Teable pricing compare with Coda?",
+        "answer": "Coda bills paid workspaces per Doc Maker; editors and viewers are free. Our notes do not quote current Coda plan prices. Teable Cloud Free is $0 with row and storage limits. Catalog notes list Pro about $13/seat/mo yearly and Business about $20/seat/mo yearly. Confirm both sites."
+      },
+      {
+        "question": "Is there an open-source Coda alternative?",
+        "answer": "Teable and NocoDB. Teable is an Airtable-like grid on Postgres, with a cloud plan and a self-host path. NocoDB is an Airtable-style UI on Postgres or MySQL you own. Neither copies Coda’s doc canvas."
+      },
+      {
+        "question": "How do I switch from Coda?",
+        "answer": "Separate docs from tables. Export tables and download attachments. Rebuild formulas, buttons, automations, and Packs. Confirm the next plan’s row and seat limits. Run both tools until the replacement is the daily workspace."
+      },
+      {
+        "question": "When should I stay on Coda?",
+        "answer": "Stay when pages, Packs, and automations in one canvas are the work, and Doc Maker pricing matches that canvas. Move when you mostly need tables, or when a small team is paying for makers it does not use."
       }
     ]
   }
