@@ -25,6 +25,9 @@ export default function Footer() {
             <Link href="/vs" className="hover:text-indigo-600">
               Head-to-head
             </Link>
+            <Link href="/calculator" className="hover:text-indigo-600">
+              Seat-tax calculator
+            </Link>
             <Link href="/about" className="hover:text-indigo-600">
               About
             </Link>

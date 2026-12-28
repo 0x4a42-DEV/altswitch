@@ -28,6 +28,7 @@ HTTP → HTTPS is Railway’s edge (verified 2026-11-03: `http://altswitch.xyz` 
 
 - Tool comparison pages with alternatives (pros/cons/bestFor/pricingNotes)
 - Head-to-head `/vs/[slug]` pages for wired partners vs catalog incumbents
+- `/calculator` SaaS seat-tax estimator with shareable query params
 - Search, featured cards, about page
 - Affiliate-aware outbound links (`AFFILIATES.md`, `PAGE-GATE.md`)
 - `/articles` — **killed/parked** until GSC clicks convert toward affiliate $ (see `ARTICLES.md`)

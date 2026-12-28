@@ -149,6 +149,17 @@ export default function HomePage() {
           <div className="mt-8">
             <SearchBox tools={tools} />
           </div>
+          <p className="mt-4 text-sm text-zinc-600">
+            Estimate a seat or usage bill with the{" "}
+            <Link href="/calculator" className="text-indigo-600 hover:underline">
+              SaaS seat-tax calculator
+            </Link>
+            , or open a{" "}
+            <Link href="/vs" className="text-indigo-600 hover:underline">
+              head-to-head comparison
+            </Link>
+            .
+          </p>
         </div>
       </section>
 
@@ -178,6 +189,26 @@ export default function HomePage() {
             </li>
           ))}
         </ul>
+      </section>
+
+      <section className="mx-auto max-w-5xl px-4 pb-14">
+        <div className="rounded-2xl border border-indigo-200 bg-indigo-50/50 p-5 sm:flex sm:items-center sm:justify-between sm:gap-6">
+          <div>
+            <h2 className="text-xl font-semibold text-zinc-900">
+              SaaS seat-tax calculator
+            </h2>
+            <p className="mt-1 max-w-2xl text-sm text-zinc-600">
+              Plug in seats, contacts, tickets, or tasks. See an annual list-price
+              estimate against wired alternatives, then share the URL.
+            </p>
+          </div>
+          <Link
+            href="/calculator"
+            className="mt-4 inline-flex rounded-full bg-indigo-600 px-4 py-2 text-sm font-medium text-white hover:bg-indigo-500 sm:mt-0"
+          >
+            Open calculator →
+          </Link>
+        </div>
       </section>
 
       <section className="mx-auto max-w-5xl px-4 pb-14">

@@ -16,7 +16,11 @@ export function getVsBySlug(slug: string): VsComparison | undefined {
 
 /** Head-to-head pages that belong on an incumbent `/alternatives/[slug]` page. */
 export function getVsForIncumbent(toolSlug: string): VsComparison[] {
-  return vsComparisons.filter((row) => row.incumbentToolSlug === toolSlug);
+  return vsComparisons.filter(
+    (row) =>
+      row.incumbentToolSlug === toolSlug ||
+      (row.alsoOnToolSlugs ?? []).includes(toolSlug),
+  );
 }
 
 export function relatedVsComparisons(
