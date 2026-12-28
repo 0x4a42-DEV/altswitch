@@ -168,6 +168,14 @@ export default async function VsComparisonPage({ params }: Props) {
           <p className="mt-3 max-w-3xl text-base leading-relaxed text-zinc-700">
             {comparison.verdict}
           </p>
+          {showCommission && (
+            <p className="mt-4 text-sm text-zinc-500">
+              Some links may earn us a commission.{" "}
+              <Link href="/disclosure" className="text-indigo-600 hover:underline">
+                Disclosure
+              </Link>
+            </p>
+          )}
           <div className="mt-6 flex flex-wrap gap-3">
             <a
               href={partnerHref}
