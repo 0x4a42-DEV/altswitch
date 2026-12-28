@@ -170,11 +170,10 @@ export default function HomePage() {
       </section>
 
       <section id="tools" className="mx-auto max-w-5xl scroll-mt-20 px-4 py-14">
-        <h2 className="text-2xl font-semibold text-zinc-900">Popular switches</h2>
+        <h2 className="text-2xl font-semibold text-zinc-900">Common switches</h2>
         <p className="mt-1 max-w-2xl text-zinc-600">
-          We put Close, Gorgias, Cal.com, and beehiiv on the first cards. Each
-          link opens a full comparison with several options and the tradeoffs
-          written down.
+          Start with one of these. Each card opens a full comparison with prices
+          and trade-offs.
         </p>
         <ul className="mt-8 grid gap-4 sm:grid-cols-2">
           {switches.map((row) => (
@@ -224,8 +223,8 @@ export default function HomePage() {
               Head-to-head
             </h2>
             <p className="mt-1 max-w-2xl text-zinc-600">
-              Focused partner vs incumbent pages. Each one links back to the
-              full alternatives shortlist.
+              Side-by-side comparisons of two tools. Each one links back to the
+              full alternatives list.
             </p>
           </div>
           <Link
